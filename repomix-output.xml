@@ -1,0 +1,4595 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.gitignore
+eslint.config.js
+index.html
+package.json
+public/audio/Tum Hi Ho.mp3
+public/favicon.svg
+public/icons.svg
+public/memories/1.jpeg
+public/memories/10.jpeg
+public/memories/11.jpeg
+public/memories/12.jpeg
+public/memories/13.jpeg
+public/memories/14.jpeg
+public/memories/19.jpeg
+public/memories/2.jpeg
+public/memories/20.jpeg
+public/memories/21.jpeg
+public/memories/22.jpeg
+public/memories/23.jpeg
+public/memories/24.jpeg
+public/memories/25.jpeg
+public/memories/26.jpeg
+public/memories/28.jpeg
+public/memories/29.jpeg
+public/memories/3.jpeg
+public/memories/30.jpeg
+public/memories/31.jpeg
+public/memories/32.jpeg
+public/memories/33.jpeg
+public/memories/34.jpeg
+public/memories/35.jpeg
+public/memories/36.jpeg
+public/memories/37.jpeg
+public/memories/38.jpeg
+public/memories/39.jpeg
+public/memories/4.jpeg
+public/memories/40.jpeg
+public/memories/41.jpeg
+public/memories/42.jpeg
+public/memories/43.jpeg
+public/memories/44.jpeg
+public/memories/45.jpeg
+public/memories/46.jpeg
+public/memories/47.jpeg
+public/memories/48.jpeg
+public/memories/49.jpeg
+public/memories/5.jpeg
+public/memories/50.jpeg
+public/memories/51.jpeg
+public/memories/52.jpeg
+public/memories/53.jpeg
+public/memories/54.jpeg
+public/memories/55.jpeg
+public/memories/56.jpeg
+public/memories/57.jpeg
+public/memories/58.jpeg
+public/memories/59.jpeg
+public/memories/6.jpeg
+public/memories/60.jpeg
+public/memories/61.jpeg
+public/memories/62.jpeg
+public/memories/63.jpeg
+public/memories/64.jpeg
+public/memories/65.jpeg
+public/memories/7.jpeg
+public/memories/8.jpeg
+public/memories/9.jpeg
+public/music/agar-tum-saath-ho.mp3
+public/music/cover-agar-tum.jpeg
+public/music/cover-dil-diyan.jpeg
+public/music/cover-hawayein.jpeg
+public/music/cover-khairiyat.jpeg
+public/music/cover-phir-bhi.jpeg
+public/music/cover-raabta.jpeg
+public/music/cover-tu-hi-yaar.jpeg
+public/music/cover-tum-hi-ho.jpeg
+public/music/dil-diyan-gallan.mp3
+public/music/hawayein.mp3
+public/music/khairiyat.mp3
+public/music/phir-bhi-tumko.mp3
+public/music/raabta.mp3
+public/music/tu-hi-yaar.mp3
+public/music/tum-hi-ho.mp3
+public/voice/1.mp4
+public/voice/10.mp4
+public/voice/11.mp4
+public/voice/12.mp4
+public/voice/13.mp4
+public/voice/14.mp4
+public/voice/15.mp4
+public/voice/16.mp4
+public/voice/17.mp4
+public/voice/18.mp4
+public/voice/19.mp4
+public/voice/2.mp4
+public/voice/20.mp4
+public/voice/21.mp4
+public/voice/22.mp4
+public/voice/23.mp4
+public/voice/24.mp4
+public/voice/25.mp4
+public/voice/26.mp4
+public/voice/27.mp4
+public/voice/28.mp4
+public/voice/29.mp4
+public/voice/3.mp4
+public/voice/30.mp4
+public/voice/31.mp4
+public/voice/32.mp4
+public/voice/33.mp4
+public/voice/34.mp4
+public/voice/35.mp4
+public/voice/36.mp4
+public/voice/37.mp4
+public/voice/38.mp4
+public/voice/39.mp4
+public/voice/4.mp4
+public/voice/40.mp4
+public/voice/41.mp4
+public/voice/42.mp4
+public/voice/43.mp4
+public/voice/44.mp4
+public/voice/45.mp4
+public/voice/46.mp4
+public/voice/47.mp4
+public/voice/48.mp4
+public/voice/49.mp4
+public/voice/5.mp4
+public/voice/50.mp4
+public/voice/51.mp4
+public/voice/52.mp4
+public/voice/53.mp4
+public/voice/54.mp4
+public/voice/6.mp4
+public/voice/7.mp4
+public/voice/8.mp4
+public/voice/9.mp4
+README.md
+src/App.jsx
+src/assets/hero.png
+src/assets/react.svg
+src/assets/vite.svg
+src/components/CardGame.jsx
+src/components/Chatbot.jsx
+src/components/ChatBubble.jsx
+src/components/Finale.jsx
+src/components/FunZone.jsx
+src/components/Galaxy.jsx
+src/components/GalaxyStar.jsx
+src/components/games/CardGame.jsx
+src/components/games/QuizGame.jsx
+src/components/games/SecretReveal.jsx
+src/components/Landing.jsx
+src/components/LetterEngine.jsx
+src/components/LoveStats.jsx
+src/components/map/CustomPin.jsx
+src/components/map/PlaceCard.jsx
+src/components/MemoryModal.jsx
+src/components/music/PlaylistItem.jsx
+src/components/music/ProgressBar.jsx
+src/components/music/VinylDisk.jsx
+src/components/MusicPlayer.jsx
+src/components/OurMap.jsx
+src/components/SecretVault.jsx
+src/components/stats/MeetupCountdown.jsx
+src/components/stats/MilestoneBanner.jsx
+src/components/stats/StatCard.jsx
+src/components/Timeline.jsx
+src/components/vault/HiddenStars.jsx
+src/components/vault/PasswordGate.jsx
+src/components/vault/SecretCard.jsx
+src/components/vault/VaultContent.jsx
+src/data/chapters.js
+src/data/games.js
+src/data/loveStats.js
+src/data/memories.js
+src/data/music.js
+src/data/places.js
+src/data/vault.js
+src/hooks/useCountdown.js
+src/hooks/useLoveStats.js
+src/hooks/useScrollProgress.js
+src/hooks/useStarfield.js
+src/hooks/useTypingEffect.js
+src/index.css
+src/main.jsx
+vite.config.js
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".gitignore">
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+</file>
+
+<file path="eslint.config.js">
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+import { defineConfig, globalIgnores } from 'eslint/config'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{js,jsx}'],
+    extends: [
+      js.configs.recommended,
+      reactHooks.configs.flat.recommended,
+      reactRefresh.configs.vite,
+    ],
+    languageOptions: {
+      ecmaVersion: 2020,
+      globals: globals.browser,
+      parserOptions: {
+        ecmaVersion: 'latest',
+        ecmaFeatures: { jsx: true },
+        sourceType: 'module',
+      },
+    },
+    rules: {
+      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+    },
+  },
+])
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>our-universe</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "our-universe",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-spring/web": "^10.0.3",
+    "@tailwindcss/vite": "^4.2.4",
+    "axios": "^1.15.2",
+    "framer-motion": "^12.38.0",
+    "gsap": "^3.15.0",
+    "howler": "^2.2.4",
+    "leaflet": "^1.9.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.14.2",
+    "tailwindcss": "^4.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.4"
+  }
+}
+</file>
+
+<file path="public/favicon.svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" fill="none" viewBox="0 0 48 46"><path fill="#863bff" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z" style="fill:#863bff;fill:color(display-p3 .5252 .23 1);fill-opacity:1"/><mask id="a" width="48" height="46" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M25.842 44.938c-.664.844-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.183c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.498 0-3.579-1.842-3.579H1.133c-.92 0-1.456-1.04-.92-1.787L9.91.473c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.578 1.842 3.578h11.377c.943 0 1.473 1.088.89 1.832L25.843 44.94z" style="fill:#000;fill-opacity:1"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#ede6ff" rx="5.508" ry="14.704" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -4.47 31.516)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#ede6ff" rx="10.399" ry="29.851" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -39.328 7.883)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#7e14ff" rx="5.508" ry="30.487" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -25.913 -14.639)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -32.644 -3.334)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -34.34 30.47)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#ede6ff" rx="14.072" ry="22.078" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="rotate(93.35 24.506 48.493)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx=".387" cy="8.972" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(39.51 .387 8.972)"/></g><g filter="url(#k)"><ellipse cx="47.523" cy="-6.092" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 47.523 -6.092)"/></g><g filter="url(#l)"><ellipse cx="41.412" cy="6.333" fill="#47bfff" rx="5.971" ry="9.665" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 41.412 6.333)"/></g><g filter="url(#m)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#n)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#o)"><ellipse cx="35.651" cy="29.907" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 35.651 29.907)"/></g><g filter="url(#p)"><ellipse cx="38.418" cy="32.4" fill="#47bfff" rx="5.971" ry="15.297" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 38.418 32.4)"/></g></g><defs><filter id="b" width="60.045" height="41.654" x="-19.77" y="16.149" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-54.613" y="-7.533" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-49.64" y="2.03" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-45.045" y="20.029" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-43.513" y="21.178" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="15.756" y="-17.901" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-27.636" y="-22.853" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="20.116" y="-38.415" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="24.641" y="-11.323" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="8.244" y="-2.416" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="18.713" y="10.588" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="public/icons.svg">
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bluesky-icon" viewBox="0 0 16 17">
+    <g clip-path="url(#bluesky-clip)"><path fill="#08060d" d="M7.75 7.735c-.693-1.348-2.58-3.86-4.334-5.097-1.68-1.187-2.32-.981-2.74-.79C.188 2.065.1 2.812.1 3.251s.241 3.602.398 4.13c.52 1.744 2.367 2.333 4.07 2.145-2.495.37-4.71 1.278-1.805 4.512 3.196 3.309 4.38-.71 4.987-2.746.608 2.036 1.307 5.91 4.93 2.746 2.72-2.746.747-4.143-1.747-4.512 1.702.189 3.55-.4 4.07-2.145.156-.528.397-3.691.397-4.13s-.088-1.186-.575-1.406c-.42-.19-1.06-.395-2.741.79-1.755 1.24-3.64 3.752-4.334 5.099"/></g>
+    <defs><clipPath id="bluesky-clip"><path fill="#fff" d="M.1.85h15.3v15.3H.1z"/></clipPath></defs>
+  </symbol>
+  <symbol id="discord-icon" viewBox="0 0 20 19">
+    <path fill="#08060d" d="M16.224 3.768a14.5 14.5 0 0 0-3.67-1.153c-.158.286-.343.67-.47.976a13.5 13.5 0 0 0-4.067 0c-.128-.306-.317-.69-.476-.976A14.4 14.4 0 0 0 3.868 3.77C1.546 7.28.916 10.703 1.231 14.077a14.7 14.7 0 0 0 4.5 2.306q.545-.748.965-1.587a9.5 9.5 0 0 1-1.518-.74q.191-.14.372-.293c2.927 1.369 6.107 1.369 8.999 0q.183.152.372.294-.723.437-1.52.74.418.838.963 1.588a14.6 14.6 0 0 0 4.504-2.308c.37-3.911-.63-7.302-2.644-10.309m-9.13 8.234c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.894 0 1.614.82 1.599 1.82.001 1-.705 1.82-1.6 1.82m5.91 0c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.893 0 1.614.82 1.599 1.82 0 1-.706 1.82-1.6 1.82"/>
+  </symbol>
+  <symbol id="documentation-icon" viewBox="0 0 21 20">
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="m15.5 13.333 1.533 1.322c.645.555.967.833.967 1.178s-.322.623-.967 1.179L15.5 18.333m-3.333-5-1.534 1.322c-.644.555-.966.833-.966 1.178s.322.623.966 1.179l1.534 1.321"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M17.167 10.836v-4.32c0-1.41 0-2.117-.224-2.68-.359-.906-1.118-1.621-2.08-1.96-.599-.21-1.349-.21-2.848-.21-2.623 0-3.935 0-4.983.369-1.684.591-3.013 1.842-3.641 3.428C3 6.449 3 7.684 3 10.154v2.122c0 2.558 0 3.838.706 4.726q.306.383.713.671c.76.536 1.79.64 3.581.66"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M3 10a2.78 2.78 0 0 1 2.778-2.778c.555 0 1.209.097 1.748-.047.48-.129.854-.503.982-.982.145-.54.048-1.194.048-1.749a2.78 2.78 0 0 1 2.777-2.777"/>
+  </symbol>
+  <symbol id="github-icon" viewBox="0 0 19 19">
+    <path fill="#08060d" fill-rule="evenodd" d="M9.356 1.85C5.05 1.85 1.57 5.356 1.57 9.694a7.84 7.84 0 0 0 5.324 7.44c.387.079.528-.168.528-.376 0-.182-.013-.805-.013-1.454-2.165.467-2.616-.935-2.616-.935-.349-.91-.864-1.143-.864-1.143-.71-.48.051-.48.051-.48.787.051 1.2.805 1.2.805.695 1.194 1.817.857 2.268.649.064-.507.27-.857.49-1.052-1.728-.182-3.545-.857-3.545-3.87 0-.857.31-1.558.8-2.104-.078-.195-.349-1 .077-2.078 0 0 .657-.208 2.14.805a7.5 7.5 0 0 1 1.946-.26c.657 0 1.328.092 1.946.26 1.483-1.013 2.14-.805 2.14-.805.426 1.078.155 1.883.078 2.078.502.546.799 1.247.799 2.104 0 3.013-1.818 3.675-3.558 3.87.284.247.528.714.528 1.454 0 1.052-.012 1.896-.012 2.156 0 .208.142.455.528.377a7.84 7.84 0 0 0 5.324-7.441c.013-4.338-3.48-7.844-7.773-7.844" clip-rule="evenodd"/>
+  </symbol>
+  <symbol id="social-icon" viewBox="0 0 20 20">
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M12.5 6.667a4.167 4.167 0 1 0-8.334 0 4.167 4.167 0 0 0 8.334 0"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M2.5 16.667a5.833 5.833 0 0 1 8.75-5.053m3.837.474.513 1.035c.07.144.257.282.414.309l.93.155c.596.1.736.536.307.965l-.723.73a.64.64 0 0 0-.152.531l.207.903c.164.715-.213.991-.84.618l-.872-.52a.63.63 0 0 0-.577 0l-.872.52c-.624.373-1.003.094-.84-.618l.207-.903a.64.64 0 0 0-.152-.532l-.723-.729c-.426-.43-.289-.864.306-.964l.93-.156a.64.64 0 0 0 .412-.31l.513-1.034c.28-.562.735-.562 1.012 0"/>
+  </symbol>
+  <symbol id="x-icon" viewBox="0 0 19 19">
+    <path fill="#08060d" fill-rule="evenodd" d="M1.893 1.98c.052.072 1.245 1.769 2.653 3.77l2.892 4.114c.183.261.333.48.333.486s-.068.089-.152.183l-.522.593-.765.867-3.597 4.087c-.375.426-.734.834-.798.905a1 1 0 0 0-.118.148c0 .01.236.017.664.017h.663l.729-.83c.4-.457.796-.906.879-.999a692 692 0 0 0 1.794-2.038c.034-.037.301-.34.594-.675l.551-.624.345-.392a7 7 0 0 1 .34-.374c.006 0 .93 1.306 2.052 2.903l2.084 2.965.045.063h2.275c1.87 0 2.273-.003 2.266-.021-.008-.02-1.098-1.572-3.894-5.547-2.013-2.862-2.28-3.246-2.273-3.266.008-.019.282-.332 2.085-2.38l2-2.274 1.567-1.782c.022-.028-.016-.03-.65-.03h-.674l-.3.342a871 871 0 0 1-1.782 2.025c-.067.075-.405.458-.75.852a100 100 0 0 1-.803.91c-.148.172-.299.344-.99 1.127-.304.343-.32.358-.345.327-.015-.019-.904-1.282-1.976-2.808L6.365 1.85H1.8zm1.782.91 8.078 11.294c.772 1.08 1.413 1.973 1.425 1.984.016.017.241.02 1.05.017l1.03-.004-2.694-3.766L7.796 5.75 5.722 2.852l-1.039-.004-1.039-.004z" clip-rule="evenodd"/>
+  </symbol>
+</svg>
+</file>
+
+<file path="README.md">
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+</file>
+
+<file path="src/App.jsx">
+import { useState } from 'react'
+import Landing from './components/Landing'
+import Timeline from './components/Timeline'
+import Galaxy from './components/Galaxy'
+import MusicPlayer from './components/MusicPlayer'
+import OurMap from './components/OurMap'
+import Chatbot from './components/Chatbot'
+import LetterEngine from './components/LetterEngine'
+import LoveStats from './components/LoveStats'
+import SecretVault from './components/SecretVault'
+import FunZone from './components/FunZone'
+import Finale from './components/Finale'
+
+export default function App() {
+  const [entered, setEntered] = useState(false)
+
+  if (!entered) {
+    return <Landing onEnter={() => setEntered(true)} />
+  }
+
+  return (
+    <main className="bg-black text-white">
+      <Timeline />
+      <Galaxy />
+      <FunZone />
+      <MusicPlayer />
+      <OurMap />
+      <Chatbot />
+      <LetterEngine />
+      <LoveStats />
+      <SecretVault />
+      <Finale onRestart={() => setEntered(false)} />
+    </main>
+  )
+}
+</file>
+
+<file path="src/assets/react.svg">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
+</file>
+
+<file path="src/assets/vite.svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="src/components/CardGame.jsx">
+import { useState, useEffect } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { cardPairs } from '../../data/games'
+
+// Duplicate + assign unique uid to each card, then shuffle
+function buildDeck(pairs) {
+  const deck = pairs.flatMap((card) => [
+    { ...card, uid: `${card.id}-a` },
+    { ...card, uid: `${card.id}-b` },
+  ])
+  // Fisher-Yates shuffle
+  for (let i = deck.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[deck[i], deck[j]] = [deck[j], deck[i]]
+  }
+  return deck
+}
+
+export default function CardGame({ onComplete }) {
+  const [cards,   setCards]   = useState(() => buildDeck(cardPairs))
+  const [flipped, setFlipped] = useState([])   // uids currently face-up
+  const [matched, setMatched] = useState([])   // ids that have been matched
+  const [moves,   setMoves]   = useState(0)
+  const [won,     setWon]     = useState(false)
+  const [locked,  setLocked]  = useState(false) // prevent clicks during flip-back animation
+
+  // Check for win
+  useEffect(() => {
+    if (matched.length > 0 && matched.length === cardPairs.length) {
+      setTimeout(() => {
+        setWon(true)
+        onComplete?.()
+      }, 600)
+    }
+  }, [matched])
+
+  // Check for match when 2 cards are flipped
+  useEffect(() => {
+    if (flipped.length !== 2) return
+    setLocked(true)
+    setMoves(m => m + 1)
+
+    const [uidA, uidB] = flipped
+    const cardA = cards.find(c => c.uid === uidA)
+    const cardB = cards.find(c => c.uid === uidB)
+
+    if (cardA && cardB && cardA.id === cardB.id) {
+      // Match! Keep them revealed
+      setMatched(m => [...m, cardA.id])
+      setFlipped([])
+      setLocked(false)
+    } else {
+      // No match — flip back after delay
+      setTimeout(() => {
+        setFlipped([])
+        setLocked(false)
+      }, 950)
+    }
+  }, [flipped])
+
+  const handleFlip = (uid) => {
+    if (locked) return
+    if (flipped.includes(uid)) return
+    if (flipped.length >= 2) return
+    const card = cards.find(c => c.uid === uid)
+    if (matched.includes(card?.id)) return
+    setFlipped(f => [...f, uid])
+  }
+
+  const reset = () => {
+    setCards(buildDeck(cardPairs))
+    setFlipped([])
+    setMatched([])
+    setMoves(0)
+    setWon(false)
+    setLocked(false)
+  }
+
+  if (won) {
+    return (
+      <motion.div
+        initial={{ opacity: 0, scale: 0.9 }}
+        animate={{ opacity: 1, scale: 1 }}
+        className="text-center py-8"
+      >
+        <div className="text-5xl mb-4">🎉</div>
+        <h3 className="text-2xl font-light text-white mb-2">You got them all!</h3>
+        <p className="text-white/50 text-sm mb-6">{moves} moves · not bad 😏</p>
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+          className="px-4 py-3 rounded-2xl text-sm text-violet-300 border border-violet-400/30 bg-violet-400/5 max-w-xs mx-auto mb-4"
+        >
+          🔓 Another secret unlocked!
+        </motion.div>
+        <button
+          onClick={reset}
+          className="text-xs text-white/30 hover:text-white/60 transition-colors underline"
+        >
+          play again
+        </button>
+      </motion.div>
+    )
+  }
+
+  return (
+    <div>
+      <div className="flex justify-between items-center mb-5">
+        <p className="text-xs text-white/40">Match the pairs 💜</p>
+        <p className="text-xs text-white/40">{moves} moves</p>
+      </div>
+
+      <div className="grid grid-cols-4 gap-3">
+        {cards.map((card) => {
+          const isFlipped = flipped.includes(card.uid)
+          const isMatched = matched.includes(card.id)
+          const show      = isFlipped || isMatched
+
+          return (
+            <motion.div
+              key={card.uid}
+              whileHover={!show && !locked ? { scale: 1.06 } : {}}
+              whileTap={!show && !locked ? { scale: 0.94 } : {}}
+              onClick={() => handleFlip(card.uid)}
+              className="aspect-square rounded-2xl flex flex-col items-center justify-center select-none"
+              style={{
+                cursor: show || locked ? 'default' : 'pointer',
+                background: show
+                  ? isMatched
+                    ? 'rgba(16,185,129,0.15)'
+                    : 'rgba(167,139,250,0.15)'
+                  : 'rgba(255,255,255,0.05)',
+                border: `1px solid ${
+                  show
+                    ? isMatched
+                      ? 'rgba(16,185,129,0.5)'
+                      : 'rgba(167,139,250,0.5)'
+                    : 'rgba(255,255,255,0.08)'
+                }`,
+                transition: 'background 0.3s, border 0.3s',
+                boxShadow: isMatched ? '0 0 12px rgba(16,185,129,0.2)' : 'none',
+              }}
+            >
+              <AnimatePresence mode="wait">
+                {show ? (
+                  <motion.div
+                    key="front"
+                    initial={{ opacity: 0, scale: 0.6 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.6 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-center pointer-events-none"
+                  >
+                    <div className="text-2xl mb-1">{card.emoji}</div>
+                    <div className="text-white/50 text-xs leading-tight px-1">{card.label}</div>
+                  </motion.div>
+                ) : (
+                  <motion.div
+                    key="back"
+                    initial={{ opacity: 0, scale: 0.6 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.6 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-pink-300/40 text-2xl pointer-events-none"
+                  >
+                    💜
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </motion.div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/Chatbot.jsx">
+export default function Chatbot() { return <div></div> }
+</file>
+
+<file path="src/components/ChatBubble.jsx">
+import { motion } from 'framer-motion'
+
+export default function ChatBubble({ message, index }) {
+  const isMe = message.from === 'me'
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, x: isMe ? 40 : -40, y: 10 }}
+      whileInView={{ opacity: 1, x: 0, y: 0 }}
+      viewport={{ once: true, margin: '-40px' }}
+      transition={{ duration: 0.5, delay: index * 0.15 }}
+      className={`flex ${isMe ? 'justify-end' : 'justify-start'} mb-3`}
+    >
+      <div
+        className={`
+          max-w-[75%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed
+          ${isMe
+            ? 'bg-white/10 text-white rounded-tr-sm'
+            : 'bg-white/20 text-white rounded-tl-sm'
+          }
+        `}
+      >
+        {message.text}
+      </div>
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/Finale.jsx">
+import { useState, useEffect } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+
+const lines = [
+  { text: "You made it to the end.",           delay: 0,    color: "rgba(255,255,255,0.4)" },
+  { text: "Or maybe…",                          delay: 3000, color: "rgba(255,255,255,0.4)" },
+  { text: "this is just the beginning.",        delay: 5500, color: "rgba(255,255,255,0.6)" },
+  { text: "Every photo.",                       delay: 9000, color: "rgba(249,168,212,0.6)" },
+  { text: "Every song.",                        delay: 11000, color: "rgba(167,139,250,0.6)" },
+  { text: "Every late night.",                  delay: 13000, color: "rgba(110,231,183,0.6)" },
+  { text: "Every fight we got through.",        delay: 15000, color: "rgba(251,191,36,0.6)"  },
+  { text: "Every moment I almost didn't say it.", delay: 17500, color: "rgba(251,113,133,0.6)" },
+  { text: "It was all leading here.",           delay: 20500, color: "rgba(255,255,255,0.5)" },
+  { text: "To you.",                            delay: 23500, color: "rgba(255,255,255,0.7)" },
+  { text: "In this universe…",                  delay: 27000, color: "rgba(255,255,255,0.5)" },
+  { text: "it was always you.",                 delay: 30000, color: "#f9a8d4",              large: true },
+]
+
+function useTypingLine(text, startDelay, speed = 50) {
+  const [displayed, setDisplayed] = useState('')
+  const [started, setStarted] = useState(false)
+  const [done, setDone] = useState(false)
+
+  useEffect(() => {
+    const startTimer = setTimeout(() => {
+      setStarted(true)
+      let i = 0
+      const interval = setInterval(() => {
+        setDisplayed(text.slice(0, i + 1))
+        i++
+        if (i >= text.length) {
+          clearInterval(interval)
+          setDone(true)
+        }
+      }, speed)
+      return () => clearInterval(interval)
+    }, startDelay)
+
+    return () => clearTimeout(startTimer)
+  }, [])
+
+  return { displayed, started, done }
+}
+
+function FinaleLine({ line, isLast }) {
+  const { displayed, started } = useTypingLine(line.text, line.delay, isLast ? 80 : 50)
+
+  if (!started) return null
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 8 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      className={`mb-4 ${isLast ? 'mt-8' : ''}`}
+    >
+      <span
+        className="font-light leading-relaxed"
+        style={{
+          color: line.color,
+          fontSize: line.large ? 'clamp(2rem, 6vw, 4rem)' : 'clamp(1rem, 3vw, 1.4rem)',
+          letterSpacing: line.large ? '-0.02em' : 'normal',
+        }}
+      >
+        {displayed}
+        {!line.large && (
+          <span className="animate-pulse opacity-60" style={{ color: line.color }}>|</span>
+        )}
+      </span>
+    </motion.div>
+  )
+}
+
+function Starfield() {
+  return (
+    <div className="fixed inset-0 pointer-events-none">
+      {Array.from({ length: 120 }).map((_, i) => (
+        <motion.div
+          key={i}
+          className="absolute rounded-full bg-white"
+          style={{
+            width:  Math.random() * 1.5 + 0.5,
+            height: Math.random() * 1.5 + 0.5,
+            left:   `${Math.random() * 100}%`,
+            top:    `${Math.random() * 100}%`,
+          }}
+          animate={{ opacity: [0.05, Math.random() * 0.4 + 0.1, 0.05] }}
+          transition={{
+            duration: 2 + Math.random() * 4,
+            repeat: Infinity,
+            delay: Math.random() * 5,
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
+export default function Finale({ onRestart }) {
+  const [showButton, setShowButton] = useState(false)
+  const [restarting, setRestarting] = useState(false)
+  const totalDuration = lines[lines.length - 1].delay + 3000
+
+  useEffect(() => {
+    const t = setTimeout(() => setShowButton(true), totalDuration)
+    return () => clearTimeout(t)
+  }, [])
+
+  const handleRestart = () => {
+    setRestarting(true)
+    setTimeout(() => onRestart(), 1500)
+  }
+
+  return (
+    <AnimatePresence>
+      <motion.section
+        initial={{ opacity: 0 }}
+        animate={{ opacity: restarting ? 0 : 1 }}
+        transition={{ duration: restarting ? 1.5 : 2 }}
+        className="relative min-h-screen bg-black flex items-center justify-center px-8 py-24 overflow-hidden"
+      >
+        <Starfield />
+
+        {/* Ambient center glow */}
+        <motion.div
+          className="fixed inset-0 pointer-events-none"
+          animate={{
+            background: [
+              'radial-gradient(ellipse at center, rgba(249,168,212,0.03) 0%, transparent 60%)',
+              'radial-gradient(ellipse at center, rgba(167,139,250,0.04) 0%, transparent 60%)',
+              'radial-gradient(ellipse at center, rgba(249,168,212,0.03) 0%, transparent 60%)',
+            ]
+          }}
+          transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
+        />
+
+        <div className="relative z-10 max-w-2xl mx-auto text-left">
+
+          {/* Lines */}
+          {lines.map((line, i) => (
+            <FinaleLine
+              key={i}
+              line={line}
+              isLast={i === lines.length - 1}
+            />
+          ))}
+
+          {/* Heart pulse after last line */}
+          <AnimatePresence>
+            {showButton && (
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 2 }}
+                className="mt-16"
+              >
+                {/* Beating heart */}
+                <motion.div
+                  className="text-4xl mb-10"
+                  animate={{ scale: [1, 1.15, 1, 1.1, 1] }}
+                  transition={{ duration: 1, repeat: Infinity, ease: 'easeInOut' }}
+                >
+                  💜
+                </motion.div>
+
+                {/* Restart button */}
+                <motion.button
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.8, duration: 0.8 }}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                  onClick={handleRestart}
+                  className="px-8 py-3 rounded-full text-sm tracking-widest transition-all duration-500"
+                  style={{
+                    border: '1px solid rgba(249,168,212,0.35)',
+                    color: 'rgba(249,168,212,0.8)',
+                    background: 'rgba(249,168,212,0.05)',
+                  }}
+                >
+                  Start Again 🔁
+                </motion.button>
+
+                {/* Final whisper */}
+                <motion.p
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 2, duration: 2 }}
+                  className="mt-8 text-xs text-white/15 italic"
+                >
+                  made with every bit of love I have. all of it. 🫶
+                </motion.p>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </motion.section>
+    </AnimatePresence>
+  )
+}
+</file>
+
+<file path="src/components/FunZone.jsx">
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import QuizGame from './games/QuizGame'
+import CardGame from './games/CardGame'
+import SecretReveal from './games/SecretReveal'
+
+const tabs = [
+  { id: 'quiz',  label: '❤️ Do You Know Me?',   desc: 'Answer questions about me' },
+  { id: 'cards', label: '🧠 Memory Game',        desc: 'Match the pairs' },
+]
+
+export default function FunZone() {
+  const [activeTab, setActiveTab] = useState('quiz')
+  const [unlockedCount, setUnlockedCount] = useState(0)
+
+  const handleUnlock = () => setUnlockedCount(c => Math.min(c + 1, 2))
+
+  return (
+    <section className="relative bg-black min-h-screen px-6 py-24 overflow-hidden">
+
+      {/* Ambient glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(236,72,153,0.06) 0%, transparent 70%)' }}
+      />
+
+      <div className="relative z-10 max-w-xl mx-auto">
+
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-12"
+        >
+          <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+            ✦ Fun Zone ✦
+          </div>
+          <h2 className="text-4xl md:text-5xl font-light text-white mb-4">
+            Let's play 🎮
+          </h2>
+          <p className="text-white/30 text-sm">
+            Win games, unlock secrets 🔓
+          </p>
+        </motion.div>
+
+        {/* Tab selector */}
+        <div className="flex gap-3 mb-8">
+          {tabs.map(tab => (
+            <button
+              key={tab.id}
+              onClick={() => setActiveTab(tab.id)}
+              className="flex-1 py-3 px-4 rounded-2xl text-sm transition-all duration-300 text-left"
+              style={{
+                background: activeTab === tab.id
+                  ? 'rgba(236,72,153,0.12)'
+                  : 'rgba(255,255,255,0.03)',
+                border: `1px solid ${activeTab === tab.id
+                  ? 'rgba(236,72,153,0.35)'
+                  : 'rgba(255,255,255,0.08)'}`,
+                color: activeTab === tab.id ? '#f9a8d4' : 'rgba(255,255,255,0.4)',
+              }}
+            >
+              <div className="font-medium text-xs mb-0.5">{tab.label}</div>
+              <div className="text-xs opacity-60">{tab.desc}</div>
+            </button>
+          ))}
+        </div>
+
+        {/* Game panel */}
+        <motion.div
+          className="rounded-3xl p-6"
+          style={{
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(255,255,255,0.08)',
+          }}
+        >
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={activeTab}
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -16 }}
+              transition={{ duration: 0.3 }}
+            >
+              {activeTab === 'quiz' && (
+                <QuizGame onComplete={handleUnlock} />
+              )}
+              {activeTab === 'cards' && (
+                <CardGame onComplete={handleUnlock} />
+              )}
+            </motion.div>
+          </AnimatePresence>
+        </motion.div>
+
+        {/* Secret reveal */}
+        <SecretReveal unlockedCount={unlockedCount} />
+
+      </div>
+
+      {/* Bottom fade */}
+      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-black pointer-events-none" />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/Galaxy.jsx">
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { memories } from '../data/memories'
+import MemoryModal from './MemoryModal'
+
+const SIZE = 130   // every bubble: exactly 130×130px, no exceptions
+
+function Bubble({ memory, index, onClick }) {
+  const [hovered, setHovered] = useState(false)
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, scale: 0.5 }}
+      whileInView={{ opacity: 1, scale: 1 }}
+      viewport={{ once: true, margin: '-20px' }}
+      transition={{ duration: 0.4, delay: (index % 10) * 0.035, ease: 'backOut' }}
+      whileHover={{ scale: 1.15, zIndex: 50 }}
+      onHoverStart={() => setHovered(true)}
+      onHoverEnd={() => setHovered(false)}
+      onClick={() => onClick(memory)}
+      style={{ position: 'relative', cursor: 'pointer', width: SIZE, height: SIZE }}
+    >
+      {/* glow ring */}
+      <motion.div
+        animate={{ opacity: hovered ? 1 : 0 }}
+        transition={{ duration: 0.2 }}
+        style={{
+          position: 'absolute',
+          inset: -8,
+          borderRadius: '50%',
+          background: `radial-gradient(circle, ${memory.color}55 0%, transparent 70%)`,
+          filter: 'blur(10px)',
+          pointerEvents: 'none',
+        }}
+      />
+
+      {/* circle photo — strict fixed width + height + border-radius */}
+      <div style={{
+        width:        SIZE,
+        height:       SIZE,
+        borderRadius: '50%',
+        overflow:     'hidden',
+        border:       `2.5px solid ${hovered ? memory.color : memory.color + '60'}`,
+        boxShadow:    hovered
+          ? `0 0 26px ${memory.color}80`
+          : `0 0 10px ${memory.color}30`,
+        transition:   'border-color 0.3s, box-shadow 0.3s',
+        background:   `linear-gradient(135deg, ${memory.color}30, ${memory.color}10)`,
+      }}>
+        <img
+          src={memory.image}
+          alt=""
+          style={{
+            width:          '100%',
+            height:         '100%',
+            objectFit:      'cover',
+            objectPosition: 'center top',
+            display:        'block',
+          }}
+          onError={e => { e.target.style.display = 'none' }}
+        />
+      </div>
+
+      {/* hover caption */}
+      <AnimatePresence>
+        {hovered && (
+          <motion.div
+            initial={{ opacity: 0, y: 5 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 5 }}
+            transition={{ duration: 0.15 }}
+            style={{
+              position:    'absolute',
+              top:         SIZE + 8,
+              left:        '50%',
+              transform:   'translateX(-50%)',
+              width:       152,
+              textAlign:   'center',
+              zIndex:      60,
+              pointerEvents: 'none',
+            }}
+          >
+            <div style={{
+              fontSize:       11,
+              color:          'rgba(255,255,255,0.92)',
+              background:     'rgba(0,0,0,0.88)',
+              border:         `1px solid ${memory.color}50`,
+              borderRadius:   8,
+              padding:        '4px 8px',
+              lineHeight:     1.45,
+              backdropFilter: 'blur(6px)',
+            }}>
+              {memory.caption.length > 50
+                ? memory.caption.slice(0, 50) + '…'
+                : memory.caption}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.div>
+  )
+}
+
+export default function Galaxy() {
+  const [selected, setSelected] = useState(null)
+  const randomMemory = () =>
+    setSelected(memories[Math.floor(Math.random() * memories.length)])
+
+  return (
+    <section style={{ position: 'relative', background: '#000', minHeight: '100vh', overflow: 'hidden' }}>
+
+      {/* starfield */}
+      <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+        {Array.from({ length: 120 }).map((_, i) => {
+          const a = ((i * 1664525 + 1013904223) & 0xffffffff) >>> 0
+          const b = ((a * 1664525 + 1013904223) & 0xffffffff) >>> 0
+          const c = ((b * 1664525 + 1013904223) & 0xffffffff) >>> 0
+          return (
+            <motion.div key={i}
+              style={{
+                position: 'absolute',
+                borderRadius: '50%',
+                background: '#fff',
+                width:   (c / 0xffffffff) * 2 + 1,
+                height:  (c / 0xffffffff) * 2 + 1,
+                left:    `${(a / 0xffffffff) * 100}%`,
+                top:     `${(b / 0xffffffff) * 100}%`,
+                opacity: (c / 0xffffffff) * 0.3 + 0.05,
+              }}
+              animate={{ opacity: [0.05, 0.4, 0.05] }}
+              transition={{ duration: 2 + (c / 0xffffffff) * 3, repeat: Infinity, delay: (c / 0xffffffff) * 4 }}
+            />
+          )
+        })}
+      </div>
+
+      {/* header */}
+      <motion.div
+        initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }} transition={{ duration: 0.8 }}
+        style={{ position: 'relative', zIndex: 10, textAlign: 'center', paddingTop: 96, paddingBottom: 40 }}
+      >
+        <div style={{ color: 'rgba(244,114,182,0.6)', fontSize: 11, letterSpacing: '0.2em', textTransform: 'uppercase', marginBottom: 16 }}>
+          ✦ Memory Galaxy ✦
+        </div>
+        <h2 style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', fontWeight: 300, color: '#fff', marginBottom: 12 }}>
+          Her universe of moments
+        </h2>
+        <p style={{ color: 'rgba(255,255,255,0.3)', fontSize: 13, marginBottom: 28 }}>
+          Hover to peek. Click to remember.
+        </p>
+        <motion.button
+          whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
+          onClick={randomMemory}
+          style={{
+            padding: '10px 24px', borderRadius: 99, fontSize: 13,
+            border: '1px solid rgba(244,114,182,0.4)', color: 'rgb(249,168,212)',
+            background: 'transparent', cursor: 'pointer', letterSpacing: '0.05em',
+          }}
+        >
+          Random Memory 💫
+        </motion.button>
+      </motion.div>
+
+      {/* ── THE GRID ── */}
+      <div style={{
+        position:              'relative',
+        zIndex:                10,
+        display:               'grid',
+        // exactly SIZE px columns — browser decides how many fit
+        gridTemplateColumns:   `repeat(auto-fill, ${SIZE}px)`,
+        // all rows exactly SIZE px tall — no stretching ever
+        gridAutoRows:          `${SIZE}px`,
+        gap:                   '28px',
+        justifyContent:        'center',
+        alignItems:            'center',
+        maxWidth:              1440,
+        margin:                '0 auto',
+        padding:               '0 48px 120px',
+      }}>
+        {memories.map((memory, i) => (
+          <Bubble key={memory.id} memory={memory} index={i} onClick={setSelected} />
+        ))}
+      </div>
+
+      {/* bottom fade */}
+      <div style={{
+        position: 'absolute', bottom: 0, left: 0, right: 0, height: 80,
+        background: 'linear-gradient(to bottom, transparent, #000)',
+        pointerEvents: 'none',
+      }} />
+
+      <MemoryModal memory={selected} onClose={() => setSelected(null)} />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/GalaxyStar.jsx">
+import { motion } from 'framer-motion'
+import { useState } from 'react'
+
+export default function GalaxyStar({ memory, style, onClick }) {
+  const [hovered, setHovered] = useState(false)
+
+  return (
+    <motion.div
+      className="absolute cursor-pointer"
+      style={style}
+      animate={{
+        y: [0, -12, 0, 8, 0],
+        x: [0, 4, 0, -4, 0],
+      }}
+      transition={{
+        duration: 6 + Math.random() * 4,
+        repeat: Infinity,
+        ease: 'easeInOut',
+        delay: Math.random() * 3,
+      }}
+      whileHover={{ scale: 1.12, zIndex: 20 }}
+      onHoverStart={() => setHovered(true)}
+      onHoverEnd={() => setHovered(false)}
+      onClick={() => onClick(memory)}
+    >
+      {/* Glow ring */}
+      <motion.div
+        className="absolute inset-0 rounded-full"
+        animate={{ opacity: hovered ? 1 : 0, scale: hovered ? 1.3 : 1 }}
+        transition={{ duration: 0.3 }}
+        style={{
+          background: `radial-gradient(circle, ${memory.color}40 0%, transparent 70%)`,
+          filter: 'blur(8px)',
+        }}
+      />
+
+      {/* Photo circle */}
+      <div
+        className="relative rounded-full overflow-hidden border-2 transition-all duration-300"
+        style={{
+          width: style.size,
+          height: style.size,
+          borderColor: hovered ? memory.color : `${memory.color}50`,
+          boxShadow: hovered ? `0 0 20px ${memory.color}60` : 'none',
+        }}
+      >
+        <img
+          src={memory.image}
+          alt={memory.caption}
+          className="w-full h-full object-cover"
+          onError={(e) => {
+            e.target.style.display = 'none'
+            e.target.parentElement.style.background = `linear-gradient(135deg, ${memory.color}40, ${memory.color}20)`
+          }}
+        />
+      </div>
+
+      {/* Hover caption */}
+      <motion.div
+        initial={{ opacity: 0, y: 6 }}
+        animate={{ opacity: hovered ? 1 : 0, y: hovered ? 0 : 6 }}
+        transition={{ duration: 0.2 }}
+        className="absolute left-1/2 -translate-x-1/2 mt-2 w-36 text-center pointer-events-none"
+        style={{ top: '100%' }}
+      >
+        <div
+          className="text-xs text-white/80 px-2 py-1 rounded-lg backdrop-blur-sm leading-snug"
+          style={{ background: 'rgba(0,0,0,0.7)', border: `1px solid ${memory.color}30` }}
+        >
+          {memory.caption.slice(0, 40)}…
+        </div>
+      </motion.div>
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/games/CardGame.jsx">
+import { useState, useEffect } from 'react'
+import { motion } from 'framer-motion'
+import { cardPairs } from '../../data/games'
+
+function shuffle(arr) {
+  const a = [...arr, ...arr.map(c => ({ ...c, uid: c.id + '-b' }))]
+    .map(c => ({ ...c, uid: c.uid || c.id + '-a' }))
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+export default function CardGame({ onComplete }) {
+  const [cards, setCards] = useState(() => shuffle(cardPairs))
+  const [flipped, setFlipped] = useState([])
+  const [matched, setMatched] = useState([])
+  const [moves, setMoves] = useState(0)
+  const [won, setWon] = useState(false)
+
+  useEffect(() => {
+    if (matched.length === cardPairs.length) {
+      setWon(true)
+      onComplete?.()
+    }
+  }, [matched])
+
+  useEffect(() => {
+    if (flipped.length === 2) {
+      const [a, b] = flipped.map(uid => cards.find(c => c.uid === uid))
+      if (a.id === b.id) {
+        setMatched(m => [...m, a.id])
+        setFlipped([])
+      } else {
+        setTimeout(() => setFlipped([]), 900)
+      }
+      setMoves(m => m + 1)
+    }
+  }, [flipped])
+
+  const flip = (uid) => {
+    if (flipped.length === 2) return
+    if (flipped.includes(uid)) return
+    if (matched.includes(cards.find(c => c.uid === uid)?.id)) return
+    setFlipped(f => [...f, uid])
+  }
+
+  const reset = () => {
+    setCards(shuffle(cardPairs))
+    setFlipped([])
+    setMatched([])
+    setMoves(0)
+    setWon(false)
+  }
+
+  if (won) {
+    return (
+      <motion.div
+        initial={{ opacity: 0, scale: 0.9 }}
+        animate={{ opacity: 1, scale: 1 }}
+        className="text-center py-8"
+      >
+        <div className="text-5xl mb-4">🎉</div>
+        <h3 className="text-2xl font-light text-white mb-2">You got them all!</h3>
+        <p className="text-white/50 text-sm mb-6">{moves} moves · not bad 😏</p>
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+          className="px-4 py-3 rounded-2xl text-sm text-violet-300 border border-violet-400/30 bg-violet-400/5 max-w-xs mx-auto mb-4"
+        >
+          🔓 Another secret unlocked!
+        </motion.div>
+        <button onClick={reset} className="text-xs text-white/30 hover:text-white/60 transition-colors underline">
+          play again
+        </button>
+      </motion.div>
+    )
+  }
+
+  return (
+    <div>
+      <div className="flex justify-between items-center mb-5">
+        <p className="text-xs text-white/40">Match the pairs 💜</p>
+        <p className="text-xs text-white/40">{moves} moves</p>
+      </div>
+
+      <div className="grid grid-cols-4 gap-3">
+        {cards.map((card) => {
+          const isFlipped = flipped.includes(card.uid)
+          const isMatched = matched.includes(card.id)
+          const show = isFlipped || isMatched
+
+          return (
+            <motion.div
+              key={card.uid}
+              whileHover={!show ? { scale: 1.05 } : {}}
+              whileTap={!show ? { scale: 0.95 } : {}}
+              onClick={() => !show && flip(card.uid)}
+              className="aspect-square rounded-2xl flex flex-col items-center justify-center cursor-pointer transition-all duration-300 select-none"
+              style={{
+                background: show
+                  ? isMatched
+                    ? 'rgba(16,185,129,0.15)'
+                    : 'rgba(167,139,250,0.15)'
+                  : 'rgba(255,255,255,0.05)',
+                border: `1px solid ${
+                  show
+                    ? isMatched
+                      ? 'rgba(16,185,129,0.4)'
+                      : 'rgba(167,139,250,0.4)'
+                    : 'rgba(255,255,255,0.08)'
+                }`,
+              }}
+            >
+              <AnimatePresence mode="wait">
+                {show ? (
+                  <motion.div
+                    key="front"
+                    initial={{ rotateY: 90 }}
+                    animate={{ rotateY: 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-center"
+                  >
+                    <div className="text-2xl mb-1">{card.emoji}</div>
+                    <div className="text-white/50 text-xs">{card.label}</div>
+                  </motion.div>
+                ) : (
+                  <motion.div
+                    key="back"
+                    initial={{ rotateY: -90 }}
+                    animate={{ rotateY: 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-pink-300/40 text-xl"
+                  >
+                    💜
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </motion.div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/games/QuizGame.jsx">
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { quizQuestions } from '../../data/games'
+
+export default function QuizGame({ onComplete }) {
+  const [current, setCurrent] = useState(0)
+  const [selected, setSelected] = useState(null)
+  const [score, setScore] = useState(0)
+  const [showReaction, setShowReaction] = useState(false)
+  const [finished, setFinished] = useState(false)
+
+  const q = quizQuestions[current]
+
+  const handleAnswer = (index) => {
+    if (selected !== null) return
+    setSelected(index)
+    const correct = index === q.correct
+    if (correct) setScore(s => s + 1)
+    setShowReaction(true)
+
+    setTimeout(() => {
+      setShowReaction(false)
+      setSelected(null)
+      if (current + 1 >= quizQuestions.length) {
+        setFinished(true)
+        if (correct || score + 1 >= 3) onComplete?.()
+      } else {
+        setCurrent(c => c + 1)
+      }
+    }, 2000)
+  }
+
+  if (finished) {
+    const percent = Math.round((score / quizQuestions.length) * 100)
+    return (
+      <motion.div
+        initial={{ opacity: 0, scale: 0.9 }}
+        animate={{ opacity: 1, scale: 1 }}
+        className="text-center py-8"
+      >
+        <div className="text-5xl mb-4">{percent >= 80 ? '🥺' : percent >= 60 ? '😊' : '😅'}</div>
+        <h3 className="text-2xl font-light text-white mb-2">
+          {score} / {quizQuestions.length} correct
+        </h3>
+        <p className="text-white/50 text-sm mb-6">
+          {percent >= 80
+            ? "You know me so well it's scary 💜"
+            : percent >= 60
+            ? "Pretty good… but there's more to learn 😌"
+            : "We need to talk more 😭"}
+        </p>
+        {percent >= 60 && (
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4 }}
+            className="px-4 py-3 rounded-2xl text-sm text-pink-300 border border-pink-400/30 bg-pink-400/5 max-w-xs mx-auto"
+          >
+            🔓 Secret message unlocked! Scroll down to read it.
+          </motion.div>
+        )}
+      </motion.div>
+    )
+  }
+
+  return (
+    <div>
+      {/* Progress */}
+      <div className="flex gap-1.5 mb-6">
+        {quizQuestions.map((_, i) => (
+          <div
+            key={i}
+            className="h-1 flex-1 rounded-full transition-all duration-500"
+            style={{
+              background: i < current
+                ? '#ec4899'
+                : i === current
+                ? '#f9a8d4'
+                : 'rgba(255,255,255,0.1)'
+            }}
+          />
+        ))}
+      </div>
+
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={current}
+          initial={{ opacity: 0, x: 30 }}
+          animate={{ opacity: 1, x: 0 }}
+          exit={{ opacity: 0, x: -30 }}
+          transition={{ duration: 0.35 }}
+        >
+          <p className="text-xs text-pink-400/60 tracking-widest uppercase mb-3">
+            Question {current + 1} of {quizQuestions.length}
+          </p>
+          <h3 className="text-xl text-white font-light leading-snug mb-6">
+            {q.question}
+          </h3>
+
+          <div className="grid grid-cols-1 gap-3">
+            {q.options.map((opt, i) => {
+              const isSelected = selected === i
+              const isCorrect = i === q.correct
+              const showResult = selected !== null
+
+              let borderColor = 'rgba(255,255,255,0.1)'
+              let bg = 'rgba(255,255,255,0.03)'
+              let textColor = 'rgba(255,255,255,0.7)'
+
+              if (showResult) {
+                if (isCorrect) { borderColor = '#10b981'; bg = 'rgba(16,185,129,0.1)'; textColor = '#6ee7b7' }
+                else if (isSelected) { borderColor = '#ef4444'; bg = 'rgba(239,68,68,0.1)'; textColor = '#fca5a5' }
+              } else if (isSelected) {
+                borderColor = '#ec4899'
+                bg = 'rgba(236,72,153,0.1)'
+              }
+
+              return (
+                <motion.button
+                  key={i}
+                  whileHover={selected === null ? { scale: 1.02 } : {}}
+                  whileTap={selected === null ? { scale: 0.98 } : {}}
+                  onClick={() => handleAnswer(i)}
+                  className="text-left px-4 py-3 rounded-2xl text-sm transition-all duration-300"
+                  style={{ border: `1px solid ${borderColor}`, background: bg, color: textColor }}
+                >
+                  {opt}
+                </motion.button>
+              )
+            })}
+          </div>
+
+          <AnimatePresence>
+            {showReaction && (
+              <motion.div
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                className="mt-4 text-sm text-white/60 italic text-center"
+              >
+                {q.reaction}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </motion.div>
+      </AnimatePresence>
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/games/SecretReveal.jsx">
+import { motion } from 'framer-motion'
+import { secretMessage } from '../../data/games'
+
+export default function SecretReveal({ unlockedCount }) {
+  if (unlockedCount === 0) return null
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8 }}
+      className="mt-10 relative"
+    >
+      <div className="absolute inset-0 rounded-3xl"
+        style={{
+          background: 'linear-gradient(135deg, rgba(236,72,153,0.08), rgba(167,139,250,0.08))',
+          border: '1px solid rgba(236,72,153,0.2)',
+        }}
+      />
+      <div className="relative p-6 text-center">
+        <motion.div
+          animate={{ rotate: [0, 10, -10, 0] }}
+          transition={{ duration: 2, repeat: Infinity, repeatDelay: 3 }}
+          className="text-3xl mb-4"
+        >
+          💌
+        </motion.div>
+        <p className="text-xs text-pink-400/60 tracking-widest uppercase mb-4">
+          🔓 Secret unlocked
+        </p>
+        <p className="text-white/80 text-base leading-relaxed italic max-w-sm mx-auto">
+          "{secretMessage}"
+        </p>
+        {unlockedCount >= 2 && (
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.5 }}
+            className="text-white/30 text-xs mt-4"
+          >
+            You found both secrets 💜 You really do know me.
+          </motion.p>
+        )}
+      </div>
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/Landing.jsx">
+import { useEffect, useRef, useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import useTypingEffect from '../hooks/useTypingEffect'
+
+function Starfield() {
+  const canvasRef = useRef(null)
+  const mouseRef = useRef({ x: 0, y: 0 })
+
+  useEffect(() => {
+    const canvas = canvasRef.current
+    const ctx = canvas.getContext('2d')
+    canvas.width = window.innerWidth
+    canvas.height = window.innerHeight
+
+    const stars = Array.from({ length: 200 }, () => ({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      r: Math.random() * 1.5 + 0.3,
+      alpha: Math.random(),
+      speed: Math.random() * 0.3 + 0.05,
+    }))
+
+    const onMouseMove = (e) => {
+      mouseRef.current = { x: e.clientX, y: e.clientY }
+    }
+    window.addEventListener('mousemove', onMouseMove)
+
+    let animId
+    const draw = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height)
+
+      // Mouse glow
+      const grd = ctx.createRadialGradient(
+        mouseRef.current.x, mouseRef.current.y, 0,
+        mouseRef.current.x, mouseRef.current.y, 180
+      )
+      grd.addColorStop(0, 'rgba(255,180,220,0.07)')
+      grd.addColorStop(1, 'transparent')
+      ctx.fillStyle = grd
+      ctx.fillRect(0, 0, canvas.width, canvas.height)
+
+      stars.forEach((s) => {
+        s.alpha += s.speed * 0.02
+        if (s.alpha > 1) s.speed *= -1
+        if (s.alpha < 0) s.speed *= -1
+        ctx.beginPath()
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2)
+        ctx.fillStyle = `rgba(255,255,255,${s.alpha})`
+        ctx.fill()
+      })
+
+      animId = requestAnimationFrame(draw)
+    }
+    draw()
+
+    const onResize = () => {
+      canvas.width = window.innerWidth
+      canvas.height = window.innerHeight
+    }
+    window.addEventListener('resize', onResize)
+
+    return () => {
+      cancelAnimationFrame(animId)
+      window.removeEventListener('mousemove', onMouseMove)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [])
+
+  return <canvas ref={canvasRef} className="fixed inset-0 z-0" />
+}
+
+export default function Landing({ onEnter }) {
+  const { displayed, done } = useTypingEffect(
+    "This is not just a website… it's our story.",
+    55,
+    1200
+  )
+  const [showButton, setShowButton] = useState(false)
+
+  useEffect(() => {
+    if (done) {
+      const t = setTimeout(() => setShowButton(true), 600)
+      return () => clearTimeout(t)
+    }
+  }, [done])
+
+  return (
+    <div className="relative min-h-screen bg-black flex flex-col items-center justify-center overflow-hidden">
+      <Starfield />
+
+      <div className="relative z-10 text-center px-6 max-w-2xl">
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 2 }}
+          className="mb-2 text-pink-300 text-sm tracking-widest uppercase"
+        >
+          ✦ Our Universe ✦
+        </motion.div>
+
+        <h1 className="text-2xl md:text-4xl font-light text-white leading-relaxed min-h-[3.5rem]">
+          {displayed}
+          <span className="animate-pulse text-pink-400">|</span>
+        </h1>
+
+        <AnimatePresence>
+          {showButton && (
+            <motion.button
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              onClick={onEnter}
+              className="mt-10 px-8 py-3 border border-pink-400/50 text-pink-300 rounded-full text-sm tracking-widest hover:bg-pink-400/10 transition-all duration-300 hover:border-pink-400 hover:shadow-[0_0_30px_rgba(244,114,182,0.2)]"
+            >
+              Enter Our Universe
+            </motion.button>
+          )}
+        </AnimatePresence>
+      </div>
+
+      {/* Heartbeat pulse ring */}
+      <motion.div
+        className="fixed z-0 rounded-full border border-pink-500/10"
+        style={{ width: 300, height: 300 }}
+        animate={{ scale: [1, 1.8, 1], opacity: [0.15, 0, 0.15] }}
+        transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
+      />
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/LetterEngine.jsx">
+export default function letterengine() { return <div></div> }
+</file>
+
+<file path="src/components/LoveStats.jsx">
+import { motion } from 'framer-motion'
+import useLoveStats from '../hooks/useLoveStats'
+import StatCard from './stats/StatCard'
+import MeetupCountdown from './stats/MeetupCountdown'
+import MilestoneBanner from './stats/MilestoneBanner'
+
+export default function LoveStats() {
+  const stats = useLoveStats()
+
+  return (
+    <section className="relative bg-black min-h-screen px-6 py-24 overflow-hidden">
+
+      {/* Ambient glow */}
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none"
+        style={{
+          width: 600,
+          height: 600,
+          background: 'radial-gradient(circle, rgba(249,168,212,0.05) 0%, transparent 70%)',
+        }}
+      />
+
+      <div className="relative z-10 max-w-2xl mx-auto">
+
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-14"
+        >
+          <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+            ✦ Us, in numbers ✦
+          </div>
+          <h2 className="text-4xl md:text-6xl font-light text-white mb-4">
+            Live love stats
+          </h2>
+          <p className="text-white/30 text-sm">
+            every number is real. every second counts.
+          </p>
+        </motion.div>
+
+        {/* Main stat — days together */}
+        <div className="mb-4">
+          <StatCard
+            label="days of us"
+            value={stats.totalDays}
+            emoji="💜"
+            color="#f9a8d4"
+            delay={0}
+            large
+          />
+        </div>
+
+        {/* Grid stats */}
+        <div className="grid grid-cols-2 gap-4 mb-4">
+          <StatCard
+            label="weeks together"
+            value={stats.totalWeeks}
+            emoji="📅"
+            color="#a78bfa"
+            delay={0.1}
+          />
+          <StatCard
+            label="months of chaos"
+            value={stats.totalMonths}
+            emoji="🌙"
+            color="#6ee7b7"
+            delay={0.15}
+          />
+          <StatCard
+            label="hours talked (approx)"
+            value={stats.hoursTalked}
+            emoji="🎙️"
+            color="#fbbf24"
+            delay={0.2}
+          />
+          <StatCard
+            label="total minutes"
+            value={stats.totalMinutes}
+            emoji="⏱️"
+            color="#fb7185"
+            delay={0.25}
+          />
+        </div>
+
+        {/* Milestone progress */}
+        <div className="mb-4">
+          <MilestoneBanner
+            last={stats.lastMilestone}
+            next={stats.nextMilestone}
+            totalDays={stats.totalDays}
+          />
+        </div>
+
+        {/* Countdown to next meetup */}
+        <MeetupCountdown />
+
+        {/* Live ticker */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.8 }}
+          className="text-center mt-8"
+        >
+          <p className="text-white/15 text-xs tabular-nums">
+            {stats.totalSeconds.toLocaleString()} seconds and counting 🫶
+          </p>
+        </motion.div>
+
+      </div>
+
+      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-black pointer-events-none" />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/map/CustomPin.jsx">
+import { divIcon } from 'leaflet'
+import { Marker } from 'react-leaflet'
+import { renderToStaticMarkup } from 'react-dom/server'
+
+function PinHTML({ color, emoji }) {
+  return (
+    <div style={{
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      cursor: 'pointer',
+    }}>
+      <div style={{
+        width: 42,
+        height: 42,
+        borderRadius: '50% 50% 50% 0',
+        transform: 'rotate(-45deg)',
+        background: color,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        boxShadow: `0 4px 20px ${color}80`,
+        border: '2px solid rgba(255,255,255,0.3)',
+      }}>
+        <span style={{ transform: 'rotate(45deg)', fontSize: 18 }}>
+          {emoji}
+        </span>
+      </div>
+      <div style={{
+        width: 2,
+        height: 8,
+        background: color,
+        marginTop: 0,
+        opacity: 0.6,
+      }} />
+    </div>
+  )
+}
+
+export default function CustomPin({ place, onClick }) {
+  const icon = divIcon({
+    html: renderToStaticMarkup(
+      <PinHTML color={place.color} emoji={place.emoji} />
+    ),
+    className: '',
+    iconSize: [42, 58],
+    iconAnchor: [21, 58],
+  })
+
+  return (
+    <Marker
+      position={[place.lat, place.lng]}
+      icon={icon}
+      eventHandlers={{ click: () => onClick(place) }}
+    />
+  )
+}
+</file>
+
+<file path="src/components/map/PlaceCard.jsx">
+import { motion, AnimatePresence } from 'framer-motion'
+import { useEffect } from 'react'
+
+export default function PlaceCard({ place, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+
+  return (
+    <AnimatePresence>
+      {place && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className="fixed inset-0 z-[1000] flex items-end md:items-center justify-center p-4 md:p-6"
+          style={{ background: 'rgba(0,0,0,0.75)', backdropFilter: 'blur(10px)' }}
+        >
+          <motion.div
+            initial={{ opacity: 0, y: 60, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 60, scale: 0.95 }}
+            transition={{ type: 'spring', damping: 28, stiffness: 320 }}
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-sm rounded-3xl overflow-hidden"
+            style={{
+              background: 'rgba(12,12,18,0.97)',
+              border: `1px solid ${place.color}35`,
+              boxShadow: `0 0 50px ${place.color}25`,
+            }}
+          >
+            {/* Image */}
+            <div className="relative aspect-video overflow-hidden">
+              {place.image ? (
+                <img
+                  src={place.image}
+                  alt={place.name}
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    e.target.style.display = 'none'
+                    e.target.nextSibling.style.display = 'flex'
+                  }}
+                />
+              ) : null}
+              <div
+                className="absolute inset-0 hidden items-center justify-center text-5xl"
+                style={{ background: `linear-gradient(135deg, ${place.color}30, ${place.color}10)` }}
+              >
+                {place.emoji}
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+
+              {/* Emoji badge */}
+              <div
+                className="absolute top-3 left-3 w-9 h-9 rounded-full flex items-center justify-center text-lg"
+                style={{ background: `${place.color}30`, border: `1px solid ${place.color}50` }}
+              >
+                {place.emoji}
+              </div>
+
+              {/* Close */}
+              <button
+                onClick={onClose}
+                className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/40 flex items-center justify-center text-white/60 hover:bg-black/60 transition-colors text-sm"
+              >
+                ✕
+              </button>
+            </div>
+
+            {/* Content */}
+            <div className="p-5">
+              <div
+                className="text-xs tracking-widest uppercase mb-2 font-medium"
+                style={{ color: place.color }}
+              >
+                {place.date}
+              </div>
+              <h3 className="text-lg text-white font-light mb-3 leading-snug">
+                {place.name}
+              </h3>
+              <p className="text-white/55 text-sm leading-relaxed italic">
+                "{place.caption}"
+              </p>
+
+              {/* Type badge */}
+              <div className="mt-4 flex items-center gap-2">
+                <div
+                  className="px-3 py-1 rounded-full text-xs font-medium"
+                  style={{
+                    background: `${place.color}15`,
+                    color: place.color,
+                    border: `1px solid ${place.color}25`,
+                  }}
+                >
+                  {place.type === 'first' ? '⭐ First meeting'
+                    : place.type === 'date' ? '🗓 Our date spot'
+                    : '💫 Special place'}
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  )
+}
+</file>
+
+<file path="src/components/MemoryModal.jsx">
+import { motion, AnimatePresence } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+
+// ── Voice Note Player ─────────────────────────────────────────────────────────
+function VoicePlayer({ src, color }) {
+  const audioRef   = useRef(null)
+  const [playing,  setPlaying]  = useState(false)
+  const [progress, setProgress] = useState(0)
+  const [current,  setCurrent]  = useState(0)
+  const [duration, setDuration] = useState(0)
+
+  // Reset when a new modal opens
+  useEffect(() => {
+    setPlaying(false)
+    setProgress(0)
+    setCurrent(0)
+    setDuration(0)
+    if (audioRef.current) {
+      audioRef.current.pause()
+      audioRef.current.currentTime = 0
+    }
+  }, [src])
+
+  const fmt = (s) => {
+    const m = Math.floor(s / 60)
+    const sec = Math.floor(s % 60)
+    return `${m}:${sec.toString().padStart(2, '0')}`
+  }
+
+  const toggle = () => {
+    const a = audioRef.current
+    if (!a) return
+    if (playing) { a.pause(); setPlaying(false) }
+    else         { a.play();  setPlaying(true)  }
+  }
+
+  const seek = (e) => {
+    const a = audioRef.current
+    if (!a || !duration) return
+    const rect = e.currentTarget.getBoundingClientRect()
+    const ratio = (e.clientX - rect.left) / rect.width
+    a.currentTime = ratio * duration
+  }
+
+  return (
+    <div style={{
+      marginTop:    16,
+      padding:      '14px 16px',
+      borderRadius: 18,
+      background:   `${color}12`,
+      border:       `1px solid ${color}35`,
+      display:      'flex',
+      flexDirection:'column',
+      gap:          10,
+    }}>
+      {/* Label */}
+      <div style={{ fontSize: 11, color: `${color}cc`, letterSpacing: '0.12em', textTransform: 'uppercase' }}>
+        🎙️ Voice note from Pinu
+      </div>
+
+      <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+        {/* Play / Pause button */}
+        <motion.button
+          whileTap={{ scale: 0.92 }}
+          whileHover={{ scale: 1.08 }}
+          onClick={toggle}
+          style={{
+            width:          44,
+            height:         44,
+            borderRadius:   '50%',
+            background:     color,
+            border:         'none',
+            cursor:         'pointer',
+            fontSize:       18,
+            display:        'flex',
+            alignItems:     'center',
+            justifyContent: 'center',
+            flexShrink:     0,
+            boxShadow:      `0 0 16px ${color}60`,
+          }}
+        >
+          {playing ? '⏸' : '▶️'}
+        </motion.button>
+
+        {/* Waveform-ish progress bar */}
+        <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 6 }}>
+          {/* Clickable track */}
+          <div
+            onClick={seek}
+            style={{
+              height:       6,
+              borderRadius: 99,
+              background:   `${color}25`,
+              cursor:       'pointer',
+              position:     'relative',
+              overflow:     'hidden',
+            }}
+          >
+            <motion.div
+              style={{
+                position:     'absolute',
+                left:         0,
+                top:          0,
+                height:       '100%',
+                borderRadius: 99,
+                background:   color,
+                width:        `${progress}%`,
+              }}
+              transition={{ duration: 0.1 }}
+            />
+          </div>
+
+          {/* Time */}
+          <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+            <span style={{ fontSize: 10, color: 'rgba(255,255,255,0.4)' }}>{fmt(current)}</span>
+            <span style={{ fontSize: 10, color: 'rgba(255,255,255,0.25)' }}>{duration ? fmt(duration) : '--:--'}</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Hidden audio element */}
+      <audio
+        ref={audioRef}
+        src={src}
+        onLoadedMetadata={(e) => setDuration(e.target.duration)}
+        onTimeUpdate={(e) => {
+          const a = e.target
+          setCurrent(a.currentTime)
+          setProgress(duration ? (a.currentTime / a.duration) * 100 : 0)
+        }}
+        onEnded={() => { setPlaying(false); setProgress(0); setCurrent(0) }}
+      />
+    </div>
+  )
+}
+
+// ── Modal ─────────────────────────────────────────────────────────────────────
+export default function MemoryModal({ memory, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+
+  return (
+    <AnimatePresence>
+      {memory && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          style={{
+            position:       'fixed',
+            inset:          0,
+            zIndex:         50,
+            display:        'flex',
+            alignItems:     'center',
+            justifyContent: 'center',
+            padding:        24,
+            background:     'rgba(0,0,0,0.88)',
+            backdropFilter: 'blur(14px)',
+          }}
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.85, y: 30 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.85, y: 30 }}
+            transition={{ type: 'spring', damping: 25, stiffness: 300 }}
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              position:       'relative',
+              borderRadius:   28,
+              overflow:       'hidden',
+              background:     'rgba(12,12,18,0.97)',
+              border:         `1px solid ${memory.color}35`,
+              boxShadow:      `0 0 70px ${memory.color}25`,
+              maxWidth:       460,
+              width:          '100%',
+              maxHeight:      '92vh',
+              display:        'flex',
+              flexDirection:  'column',
+            }}
+          >
+            {/* Close */}
+            <button
+              onClick={onClose}
+              style={{
+                position:       'absolute',
+                top:            14,
+                right:          14,
+                zIndex:         10,
+                width:          32,
+                height:         32,
+                borderRadius:   '50%',
+                background:     'rgba(255,255,255,0.08)',
+                border:         'none',
+                color:          'rgba(255,255,255,0.5)',
+                cursor:         'pointer',
+                fontSize:       14,
+                display:        'flex',
+                alignItems:     'center',
+                justifyContent: 'center',
+              }}
+            >
+              ✕
+            </button>
+
+            {/* Photo */}
+            <div style={{
+              width:      '100%',
+              maxHeight:  '58vh',
+              overflow:   'hidden',
+              flexShrink: 0,
+              display:    'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'center',
+              background: `linear-gradient(135deg, ${memory.color}18, ${memory.color}06)`,
+              position:   'relative',
+            }}>
+              <img
+                src={memory.image}
+                alt=""
+                style={{
+                  width:    '100%',
+                  height:   'auto',
+                  display:  'block',
+                  objectFit:'contain',
+                }}
+                onError={(e) => { e.target.style.display = 'none' }}
+              />
+              {/* bottom fade */}
+              <div style={{
+                position:   'absolute',
+                bottom:     0,
+                left:       0,
+                right:      0,
+                height:     56,
+                background: 'linear-gradient(to top, rgba(12,12,18,0.97), transparent)',
+                pointerEvents: 'none',
+              }} />
+            </div>
+
+            {/* Content */}
+            <div style={{ padding: '18px 22px 24px', overflowY: 'auto' }}>
+              <p style={{
+                color:      'rgba(255,255,255,0.88)',
+                fontSize:   14,
+                lineHeight: 1.7,
+                marginBottom: memory.voiceNote ? 0 : 0,
+              }}>
+                "{memory.caption}"
+              </p>
+
+              {/* Voice player — shown for every memory */}
+              {memory.voiceNote && (
+                <VoicePlayer src={memory.voiceNote} color={memory.color} />
+              )}
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  )
+}
+</file>
+
+<file path="src/components/music/PlaylistItem.jsx">
+import { motion } from 'framer-motion'
+
+export default function PlaylistItem({ song, index, isActive, onSelect }) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, x: -20 }}
+      whileInView={{ opacity: 1, x: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.4, delay: index * 0.08 }}
+      onClick={() => onSelect(song)}
+      className="flex items-center gap-4 p-3 rounded-2xl cursor-pointer transition-all duration-300 group"
+      style={{
+        background: isActive ? `${song.color}12` : 'transparent',
+        border: `1px solid ${isActive ? song.color + '30' : 'transparent'}`,
+      }}
+    >
+      {/* Cover thumbnail */}
+      <div
+        className="w-10 h-10 rounded-xl flex-shrink-0 overflow-hidden flex items-center justify-center text-lg"
+        style={{ background: `${song.color}25` }}
+      >
+        {song.cover
+          ? <img src={song.cover} alt={song.title} className="w-full h-full object-cover" />
+          : '🎵'
+        }
+      </div>
+
+      {/* Info */}
+      <div className="flex-1 min-w-0">
+        <div
+          className="text-sm font-medium truncate transition-colors"
+          style={{ color: isActive ? song.color : 'rgba(255,255,255,0.8)' }}
+        >
+          {song.title}
+        </div>
+        <div className="text-xs text-white/30 truncate">{song.artist}</div>
+      </div>
+
+      {/* Playing indicator */}
+      {isActive && (
+        <div className="flex items-end gap-0.5 h-4 flex-shrink-0">
+          {[1, 2, 3].map((b) => (
+            <motion.div
+              key={b}
+              className="w-0.5 rounded-full"
+              style={{ background: song.color }}
+              animate={{ height: ['40%', '100%', '60%', '100%', '40%'] }}
+              transition={{ duration: 0.8, repeat: Infinity, delay: b * 0.15 }}
+            />
+          ))}
+        </div>
+      )}
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/music/ProgressBar.jsx">
+import { useRef } from 'react'
+
+export default function ProgressBar({ current, duration, onSeek, color }) {
+  const barRef = useRef(null)
+
+  const handleClick = (e) => {
+    if (!barRef.current || !duration) return
+    const rect = barRef.current.getBoundingClientRect()
+    const ratio = (e.clientX - rect.left) / rect.width
+    onSeek(ratio * duration)
+  }
+
+  const fmt = (s) => {
+    if (!s || isNaN(s)) return '0:00'
+    const m = Math.floor(s / 60)
+    const sec = Math.floor(s % 60)
+    return `${m}:${sec.toString().padStart(2, '0')}`
+  }
+
+  const progress = duration ? (current / duration) * 100 : 0
+
+  return (
+    <div>
+      <div
+        ref={barRef}
+        onClick={handleClick}
+        className="relative h-1 rounded-full cursor-pointer group"
+        style={{ background: 'rgba(255,255,255,0.1)' }}
+      >
+        <div
+          className="absolute left-0 top-0 h-full rounded-full transition-all duration-100"
+          style={{ width: `${progress}%`, background: color }}
+        />
+        {/* Scrubber dot */}
+        <div
+          className="absolute top-1/2 -translate-y-1/2 w-3 h-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+          style={{ left: `calc(${progress}% - 6px)`, background: color }}
+        />
+      </div>
+      <div className="flex justify-between mt-1.5">
+        <span className="text-xs text-white/30">{fmt(current)}</span>
+        <span className="text-xs text-white/30">{fmt(duration)}</span>
+      </div>
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/music/VinylDisk.jsx">
+import { motion } from 'framer-motion'
+
+export default function VinylDisk({ cover, color, isPlaying }) {
+  return (
+    <div className="relative flex items-center justify-center" style={{ width: 220, height: 220 }}>
+
+      {/* Outer glow */}
+      <motion.div
+        className="absolute inset-0 rounded-full"
+        animate={{ opacity: isPlaying ? [0.3, 0.6, 0.3] : 0.1 }}
+        transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
+        style={{
+          background: `radial-gradient(circle, ${color}40 0%, transparent 70%)`,
+          filter: 'blur(16px)',
+          transform: 'scale(1.3)',
+        }}
+      />
+
+      {/* Vinyl record */}
+      <motion.div
+        className="relative rounded-full overflow-hidden"
+        style={{
+          width: 200,
+          height: 200,
+          background: 'radial-gradient(circle at 30% 30%, #2a2a2a, #0a0a0a)',
+        }}
+        animate={{ rotate: isPlaying ? 360 : 0 }}
+        transition={{
+          duration: 3,
+          repeat: isPlaying ? Infinity : 0,
+          ease: 'linear',
+        }}
+      >
+        {/* Vinyl grooves */}
+        {[40, 60, 75, 88].map((r, i) => (
+          <div
+            key={i}
+            className="absolute rounded-full border"
+            style={{
+              width: `${r}%`,
+              height: `${r}%`,
+              top: `${(100 - r) / 2}%`,
+              left: `${(100 - r) / 2}%`,
+              borderColor: 'rgba(255,255,255,0.04)',
+            }}
+          />
+        ))}
+
+        {/* Cover art in center */}
+        <div
+          className="absolute rounded-full overflow-hidden"
+          style={{
+            width: '42%',
+            height: '42%',
+            top: '29%',
+            left: '29%',
+            border: `2px solid ${color}60`,
+          }}
+        >
+          {cover ? (
+            <img src={cover} alt="cover" className="w-full h-full object-cover" />
+          ) : (
+            <div
+              className="w-full h-full flex items-center justify-center text-xl"
+              style={{ background: `linear-gradient(135deg, ${color}40, ${color}15)` }}
+            >
+              🎵
+            </div>
+          )}
+        </div>
+
+        {/* Center hole */}
+        <div
+          className="absolute rounded-full"
+          style={{
+            width: 10,
+            height: 10,
+            top: '50%',
+            left: '50%',
+            transform: 'translate(-50%, -50%)',
+            background: '#1a1a1a',
+            border: '1px solid rgba(255,255,255,0.15)',
+          }}
+        />
+      </motion.div>
+
+      {/* Tonearm */}
+      <motion.div
+        className="absolute"
+        style={{
+          width: 80,
+          height: 3,
+          top: '18%',
+          right: '2%',
+          transformOrigin: 'right center',
+          background: `linear-gradient(to left, rgba(255,255,255,0.3), rgba(255,255,255,0.1))`,
+          borderRadius: 4,
+        }}
+        animate={{ rotate: isPlaying ? -18 : -8 }}
+        transition={{ duration: 0.6, ease: 'easeInOut' }}
+      />
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/MusicPlayer.jsx">
+import { useState, useEffect, useRef } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { useInView } from 'framer-motion'
+import { playlist } from '../data/music'
+import VinylDisk from './music/VinylDisk'
+import ProgressBar from './music/ProgressBar'
+import PlaylistItem from './music/PlaylistItem'
+
+export default function MusicPlayer() {
+  const [current, setCurrent] = useState(playlist[0])
+  const [isPlaying, setIsPlaying] = useState(false)
+  const [currentTime, setCurrentTime] = useState(0)
+  const [duration, setDuration] = useState(0)
+  const [volume, setVolume] = useState(0.8)
+  const [showNote, setShowNote] = useState(false)
+
+  const audioRef = useRef(null)
+  const sectionRef = useRef(null)
+  const isInView = useInView(sectionRef, { amount: 0.4 })
+
+  // Auto-play when section comes into view
+  useEffect(() => {
+    if (isInView && !isPlaying && audioRef.current?.src) {
+      audioRef.current.play().catch(() => {})
+      setIsPlaying(true)
+    }
+    if (!isInView && isPlaying) {
+      audioRef.current?.pause()
+      setIsPlaying(false)
+    }
+  }, [isInView])
+
+  // Audio event listeners
+  useEffect(() => {
+    const audio = audioRef.current
+    if (!audio) return
+
+    const onTime = () => setCurrentTime(audio.currentTime)
+    const onLoad = () => setDuration(audio.duration)
+    const onEnd = () => playNext()
+
+    audio.addEventListener('timeupdate', onTime)
+    audio.addEventListener('loadedmetadata', onLoad)
+    audio.addEventListener('ended', onEnd)
+    return () => {
+      audio.removeEventListener('timeupdate', onTime)
+      audio.removeEventListener('loadedmetadata', onLoad)
+      audio.removeEventListener('ended', onEnd)
+    }
+  }, [current])
+
+  // Change track
+  useEffect(() => {
+    const audio = audioRef.current
+    if (!audio) return
+    audio.src = current.src
+    audio.volume = volume
+    setCurrentTime(0)
+    setShowNote(false)
+    if (isPlaying) {
+      audio.play().catch(() => {})
+    }
+    // Show note after 1.5s
+    const t = setTimeout(() => setShowNote(true), 1500)
+    return () => clearTimeout(t)
+  }, [current])
+
+  const togglePlay = () => {
+    const audio = audioRef.current
+    if (!audio) return
+    if (isPlaying) {
+      audio.pause()
+    } else {
+      audio.play().catch(() => {})
+    }
+    setIsPlaying(p => !p)
+  }
+
+  const playNext = () => {
+    const idx = playlist.findIndex(s => s.id === current.id)
+    setCurrent(playlist[(idx + 1) % playlist.length])
+  }
+
+  const playPrev = () => {
+    const idx = playlist.findIndex(s => s.id === current.id)
+    setCurrent(playlist[(idx - 1 + playlist.length) % playlist.length])
+  }
+
+  const selectSong = (song) => {
+    setCurrent(song)
+    setIsPlaying(true)
+    setTimeout(() => audioRef.current?.play().catch(() => {}), 100)
+  }
+
+  const handleSeek = (time) => {
+    if (audioRef.current) {
+      audioRef.current.currentTime = time
+      setCurrentTime(time)
+    }
+  }
+
+  const handleVolume = (e) => {
+    const v = parseFloat(e.target.value)
+    setVolume(v)
+    if (audioRef.current) audioRef.current.volume = v
+  }
+
+  return (
+    <section
+      ref={sectionRef}
+      className="relative bg-black min-h-screen px-6 py-24 overflow-hidden"
+    >
+      <audio ref={audioRef} />
+
+      {/* Ambient color blob */}
+      <motion.div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none"
+        animate={{ background: `radial-gradient(circle, ${current.color}12 0%, transparent 65%)` }}
+        transition={{ duration: 1.5 }}
+        style={{ width: 600, height: 600 }}
+      />
+
+      <div className="relative z-10 max-w-4xl mx-auto">
+
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-16"
+        >
+          <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+            ✦ Our Music Universe ✦
+          </div>
+          <h2 className="text-4xl md:text-6xl font-light text-white">
+            Songs of us
+          </h2>
+        </motion.div>
+
+        <div className="flex flex-col md:flex-row gap-12 items-start">
+
+          {/* Left — Vinyl + Controls */}
+          <div className="flex-1 flex flex-col items-center">
+
+            <VinylDisk
+              cover={current.cover}
+              color={current.color}
+              isPlaying={isPlaying}
+            />
+
+            {/* Song info */}
+            <motion.div
+              key={current.id}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="text-center mt-8 mb-6"
+            >
+              <h3 className="text-xl text-white font-light mb-1">{current.title}</h3>
+              <p className="text-white/40 text-sm">{current.artist}</p>
+            </motion.div>
+
+            {/* Personal note */}
+            <AnimatePresence>
+              {showNote && (
+                <motion.div
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
+                  className="text-center mb-6 px-4 py-3 rounded-2xl max-w-xs"
+                  style={{
+                    background: `${current.color}10`,
+                    border: `1px solid ${current.color}25`,
+                  }}
+                >
+                  <p className="text-sm italic leading-relaxed" style={{ color: current.color }}>
+                    "{current.note}"
+                  </p>
+                </motion.div>
+              )}
+            </AnimatePresence>
+
+            {/* Progress */}
+            <div className="w-full max-w-xs mb-5">
+              <ProgressBar
+                current={currentTime}
+                duration={duration}
+                onSeek={handleSeek}
+                color={current.color}
+              />
+            </div>
+
+            {/* Controls */}
+            <div className="flex items-center gap-6 mb-5">
+              <button
+                onClick={playPrev}
+                className="text-white/40 hover:text-white/80 transition-colors text-lg"
+              >
+                ⏮
+              </button>
+              <motion.button
+                whileHover={{ scale: 1.08 }}
+                whileTap={{ scale: 0.94 }}
+                onClick={togglePlay}
+                className="w-14 h-14 rounded-full flex items-center justify-center text-xl transition-all"
+                style={{ background: current.color, color: '#000' }}
+              >
+                {isPlaying ? '⏸' : '▶'}
+              </motion.button>
+              <button
+                onClick={playNext}
+                className="text-white/40 hover:text-white/80 transition-colors text-lg"
+              >
+                ⏭
+              </button>
+            </div>
+
+            {/* Volume */}
+            <div className="flex items-center gap-3 w-full max-w-xs">
+              <span className="text-white/30 text-xs">🔈</span>
+              <input
+                type="range"
+                min="0"
+                max="1"
+                step="0.01"
+                value={volume}
+                onChange={handleVolume}
+                className="flex-1 h-1 rounded-full appearance-none cursor-pointer"
+                style={{ accentColor: current.color }}
+              />
+              <span className="text-white/30 text-xs">🔊</span>
+            </div>
+          </div>
+
+          {/* Right — Playlist */}
+          <div className="flex-1 w-full">
+            <p className="text-xs text-white/30 tracking-widest uppercase mb-4 px-1">
+              Playlist
+            </p>
+            <div className="space-y-1">
+              {playlist.map((song, i) => (
+                <PlaylistItem
+                  key={song.id}
+                  song={song}
+                  index={i}
+                  isActive={song.id === current.id}
+                  onSelect={selectSong}
+                />
+              ))}
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-black pointer-events-none" />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/OurMap.jsx">
+import { useState, useEffect } from 'react'
+import { motion } from 'framer-motion'
+import { MapContainer, TileLayer, useMap } from 'react-leaflet'
+import { places } from '../data/places'
+import CustomPin from './map/CustomPin'
+import PlaceCard from './map/PlaceCard'
+
+// Dark map tiles
+const DARK_TILE = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+const TILE_ATTR = '&copy; <a href="https://carto.com/">CARTO</a>'
+
+// Center map on all places
+function getCenter() {
+  const avgLat = places.reduce((s, p) => s + p.lat, 0) / places.length
+  const avgLng = places.reduce((s, p) => s + p.lng, 0) / places.length
+  return [avgLat, avgLng]
+}
+
+// Fly to selected place
+function MapFlyTo({ place }) {
+  const map = useMap()
+  useEffect(() => {
+    if (place) {
+      map.flyTo([place.lat, place.lng], 15, { duration: 1.2 })
+    }
+  }, [place])
+  return null
+}
+
+// Legend item
+function LegendDot({ color, emoji, label }) {
+  return (
+    <div className="flex items-center gap-2">
+      <div
+        className="w-6 h-6 rounded-full flex items-center justify-center text-xs"
+        style={{ background: `${color}25`, border: `1px solid ${color}50` }}
+      >
+        {emoji}
+      </div>
+      <span className="text-xs text-white/40">{label}</span>
+    </div>
+  )
+}
+
+export default function OurMap() {
+  const [selected, setSelected] = useState(null)
+  const center = getCenter()
+
+  return (
+    <section className="relative bg-black min-h-screen py-24 overflow-hidden">
+
+      {/* Header */}
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="text-center mb-12 px-6"
+      >
+        <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+          ✦ Our Journey ✦
+        </div>
+        <h2 className="text-4xl md:text-6xl font-light text-white mb-4">
+          Every place we've been
+        </h2>
+        <p className="text-white/30 text-sm max-w-sm mx-auto">
+          Tap any pin to relive the memory
+        </p>
+      </motion.div>
+
+      {/* Map container */}
+      <motion.div
+        initial={{ opacity: 0, scale: 0.98 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 1 }}
+        className="relative mx-4 md:mx-12 rounded-3xl overflow-hidden"
+        style={{
+          height: '60vh',
+          minHeight: 400,
+          border: '1px solid rgba(255,255,255,0.08)',
+          boxShadow: '0 0 80px rgba(236,72,153,0.08)',
+        }}
+      >
+        <MapContainer
+          center={center}
+          zoom={13}
+          style={{ width: '100%', height: '100%' }}
+          zoomControl={false}
+          scrollWheelZoom={false}
+        >
+          <TileLayer url={DARK_TILE} attribution={TILE_ATTR} />
+          <MapFlyTo place={selected} />
+          {places.map((place) => (
+            <CustomPin
+              key={place.id}
+              place={place}
+              onClick={setSelected}
+            />
+          ))}
+        </MapContainer>
+
+        {/* Legend overlay */}
+        <div
+          className="absolute bottom-4 left-4 z-[999] rounded-2xl p-3 flex flex-col gap-2"
+          style={{
+            background: 'rgba(0,0,0,0.75)',
+            border: '1px solid rgba(255,255,255,0.08)',
+            backdropFilter: 'blur(12px)',
+          }}
+        >
+          <LegendDot color="#f9a8d4" emoji="💫" label="First meeting" />
+          <LegendDot color="#fbbf24" emoji="🍕" label="Date spots" />
+          <LegendDot color="#fb7185" emoji="🫶" label="Special places" />
+        </div>
+
+        {/* Place count */}
+        <div
+          className="absolute top-4 right-4 z-[999] rounded-2xl px-3 py-2"
+          style={{
+            background: 'rgba(0,0,0,0.75)',
+            border: '1px solid rgba(255,255,255,0.08)',
+            backdropFilter: 'blur(12px)',
+          }}
+        >
+          <span className="text-xs text-white/50">
+            {places.length} places · our universe
+          </span>
+        </div>
+      </motion.div>
+
+      {/* Place list below map */}
+      <div className="mt-10 px-6 md:px-12 max-w-4xl mx-auto">
+        <p className="text-xs text-white/30 tracking-widest uppercase mb-5">
+          All our places
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          {places.map((place, i) => (
+            <motion.div
+              key={place.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.07 }}
+              onClick={() => setSelected(place)}
+              className="flex items-center gap-3 p-3 rounded-2xl cursor-pointer transition-all duration-300 group"
+              style={{
+                background: selected?.id === place.id
+                  ? `${place.color}12`
+                  : 'rgba(255,255,255,0.03)',
+                border: `1px solid ${selected?.id === place.id
+                  ? place.color + '35'
+                  : 'rgba(255,255,255,0.07)'}`,
+              }}
+            >
+              <div
+                className="w-9 h-9 rounded-xl flex items-center justify-center text-lg flex-shrink-0"
+                style={{ background: `${place.color}20` }}
+              >
+                {place.emoji}
+              </div>
+              <div className="min-w-0">
+                <div className="text-sm text-white/80 truncate group-hover:text-white transition-colors">
+                  {place.name}
+                </div>
+                <div className="text-xs text-white/30 truncate">{place.date}</div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+
+      {/* Memory card popup */}
+      <PlaceCard place={selected} onClose={() => setSelected(null)} />
+
+      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-black pointer-events-none" />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/SecretVault.jsx">
+import { useState } from 'react'
+import { motion } from 'framer-motion'
+import PasswordGate from './vault/PasswordGate'
+import VaultContent from './vault/VaultContent'
+import HiddenStars from './vault/HiddenStars'
+
+export default function SecretVault() {
+  const [unlocked, setUnlocked] = useState(false)
+  const [starsFound, setStarsFound] = useState(0)
+
+  return (
+    <>
+      {/* Hidden stars float over the entire page */}
+      <HiddenStars
+        foundCount={starsFound}
+        onFind={setStarsFound}
+      />
+
+      <section className="relative bg-black min-h-screen px-6 py-24 overflow-hidden">
+
+        {/* Ambient glow */}
+        <div
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none"
+          style={{
+            width: 500,
+            height: 500,
+            background: 'radial-gradient(circle, rgba(249,168,212,0.05) 0%, transparent 70%)',
+          }}
+        />
+
+        <div className="relative z-10 max-w-md mx-auto">
+
+          {/* Header */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="text-center mb-12"
+          >
+            <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+              ✦ Hidden ✦
+            </div>
+            <h2 className="text-4xl md:text-5xl font-light text-white mb-4">
+              Secret Vault
+            </h2>
+            <p className="text-white/30 text-sm">
+              some things are just for you 🔐
+            </p>
+          </motion.div>
+
+          {/* Stars found counter */}
+          {starsFound > 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="text-center mb-6"
+            >
+              <span
+                className="text-xs px-3 py-1.5 rounded-full"
+                style={{
+                  background: 'rgba(249,168,212,0.08)',
+                  border: '1px solid rgba(249,168,212,0.2)',
+                  color: 'rgba(249,168,212,0.7)',
+                }}
+              >
+                ✦ {starsFound} / 5 hidden stars found
+              </span>
+            </motion.div>
+          )}
+
+          {/* Main panel */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="rounded-3xl p-8"
+            style={{
+              background: 'rgba(255,255,255,0.02)',
+              border: '1px solid rgba(255,255,255,0.07)',
+            }}
+          >
+            {unlocked
+              ? <VaultContent />
+              : <PasswordGate onUnlock={() => setUnlocked(true)} />
+            }
+          </motion.div>
+
+          {/* Hint about hidden stars */}
+          {!unlocked && (
+            <motion.p
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: 1 }}
+              className="text-center text-white/15 text-xs mt-6"
+            >
+              psst… there are hidden stars scattered across the page ✦
+            </motion.p>
+          )}
+        </div>
+
+        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-black pointer-events-none" />
+      </section>
+    </>
+  )
+}
+</file>
+
+<file path="src/components/stats/MeetupCountdown.jsx">
+import { motion } from 'framer-motion'
+import useCountdown from '../../hooks/useCountdown'
+import { config } from '../../data/loveStats'
+
+function TimeUnit({ value, label, color }) {
+  return (
+    <div className="flex flex-col items-center">
+      <motion.div
+        key={value}
+        initial={{ y: -10, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        className="text-3xl md:text-4xl font-light tabular-nums"
+        style={{ color }}
+      >
+        {String(value).padStart(2, '0')}
+      </motion.div>
+      <div className="text-xs text-white/30 mt-1 tracking-widest uppercase">
+        {label}
+      </div>
+    </div>
+  )
+}
+
+export default function MeetupCountdown() {
+  const { date, label, emoji } = config.nextMeetup
+  const { days, hours, minutes, seconds, passed } = useCountdown(date)
+  const color = '#f9a8d4'
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.7, delay: 0.3 }}
+      className="rounded-3xl p-6 text-center"
+      style={{
+        background: 'rgba(249,168,212,0.05)',
+        border: '1px solid rgba(249,168,212,0.15)',
+      }}
+    >
+      <div className="text-2xl mb-2">{emoji}</div>
+      <div className="text-xs text-pink-400/60 tracking-widest uppercase mb-6">
+        {label}
+      </div>
+
+      {passed ? (
+        <motion.div
+          initial={{ scale: 0.8, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          className="text-2xl text-white/80"
+        >
+          it's today 🥺 go enjoy every second
+        </motion.div>
+      ) : (
+        <>
+          <div className="flex items-center justify-center gap-6 md:gap-10">
+            <TimeUnit value={days}    label="days"    color={color} />
+            <div className="text-white/20 text-2xl mb-4">:</div>
+            <TimeUnit value={hours}   label="hours"   color={color} />
+            <div className="text-white/20 text-2xl mb-4">:</div>
+            <TimeUnit value={minutes} label="mins"    color={color} />
+            <div className="text-white/20 text-2xl mb-4">:</div>
+            <TimeUnit value={seconds} label="secs"    color={color} />
+          </div>
+
+          <p className="text-white/20 text-xs mt-6 italic">
+            every second counts 💜
+          </p>
+        </>
+      )}
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/stats/MilestoneBanner.jsx">
+import { motion } from 'framer-motion'
+
+export default function MilestoneBanner({ last, next, totalDays }) {
+  if (!next) return null
+
+  const progress = last
+    ? ((totalDays - last.days) / (next.days - last.days)) * 100
+    : (totalDays / next.days) * 100
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: 0.5 }}
+      className="rounded-3xl p-5"
+      style={{
+        background: 'rgba(167,139,250,0.06)',
+        border: '1px solid rgba(167,139,250,0.18)',
+      }}
+    >
+      <div className="flex items-center justify-between mb-3">
+        <div>
+          <div className="text-xs text-violet-400/60 tracking-widest uppercase mb-1">
+            Next milestone
+          </div>
+          <div className="text-white/80 text-sm font-light">
+            {next.emoji} {next.label}
+          </div>
+        </div>
+        <div className="text-right">
+          <div className="text-2xl text-violet-300 font-light tabular-nums">
+            {next.days - totalDays}
+          </div>
+          <div className="text-xs text-white/30">days to go</div>
+        </div>
+      </div>
+
+      {/* Progress bar */}
+      <div
+        className="h-1.5 rounded-full overflow-hidden"
+        style={{ background: 'rgba(167,139,250,0.15)' }}
+      >
+        <motion.div
+          initial={{ width: 0 }}
+          whileInView={{ width: `${Math.min(progress, 100)}%` }}
+          viewport={{ once: true }}
+          transition={{ duration: 1.2, delay: 0.8, ease: 'easeOut' }}
+          className="h-full rounded-full"
+          style={{ background: 'rgba(167,139,250,0.7)' }}
+        />
+      </div>
+
+      {last && (
+        <div className="flex justify-between mt-1.5">
+          <span className="text-xs text-white/20">{last.emoji} {last.days}d</span>
+          <span className="text-xs text-white/20">{next.emoji} {next.days}d</span>
+        </div>
+      )}
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/stats/StatCard.jsx">
+import { motion } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+
+function useCountUp(target, duration = 1200) {
+  const [value, setValue] = useState(0)
+  const prev = useRef(0)
+
+  useEffect(() => {
+    const start = prev.current
+    const diff = target - start
+    if (diff === 0) return
+    const startTime = performance.now()
+
+    const tick = (now) => {
+      const elapsed = now - startTime
+      const progress = Math.min(elapsed / duration, 1)
+      const ease = 1 - Math.pow(1 - progress, 3)
+      setValue(Math.floor(start + diff * ease))
+      if (progress < 1) requestAnimationFrame(tick)
+      else { setValue(target); prev.current = target }
+    }
+
+    requestAnimationFrame(tick)
+  }, [target])
+
+  return value
+}
+
+export default function StatCard({ label, value, suffix = '', color, emoji, delay = 0, large = false }) {
+  const animated = useCountUp(value)
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay }}
+      className="rounded-3xl p-5 flex flex-col justify-between"
+      style={{
+        background: `${color}08`,
+        border: `1px solid ${color}20`,
+        minHeight: large ? 160 : 130,
+      }}
+    >
+      <div className="text-xl mb-2">{emoji}</div>
+
+      <div>
+        <div
+          className="font-light leading-none mb-2"
+          style={{
+            fontSize: large ? 52 : 36,
+            color,
+            fontVariantNumeric: 'tabular-nums',
+          }}
+        >
+          {animated.toLocaleString()}
+          <span className="text-lg opacity-60 ml-1">{suffix}</span>
+        </div>
+        <div className="text-xs text-white/40 tracking-wide">{label}</div>
+      </div>
+    </motion.div>
+  )
+}
+</file>
+
+<file path="src/components/Timeline.jsx">
+import { useRef } from 'react'
+import { motion, useScroll, useTransform } from 'framer-motion'
+import { chapters } from '../data/chapters'
+import ChatBubble from './ChatBubble'
+
+function ChapterCard({ chapter, index }) {
+  const ref = useRef(null)
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ['start end', 'end start'],
+  })
+
+  const y = useTransform(scrollYProgress, [0, 1], [60, -60])
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0])
+  const scale = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.95, 1, 1, 0.95])
+
+  const isEven = index % 2 === 0
+
+  return (
+    <motion.div
+      ref={ref}
+      style={{ opacity, scale }}
+      className="relative min-h-screen flex items-center justify-center px-6 py-24"
+    >
+      {/* Parallax background number */}
+      <motion.div
+        style={{ y }}
+        className="absolute text-[20vw] font-bold select-none pointer-events-none"
+        style={{ y, color: chapter.color + '08', top: '10%', left: isEven ? '5%' : 'auto', right: isEven ? 'auto' : '5%' }}
+      >
+        {String(chapter.id).padStart(2, '0')}
+      </motion.div>
+
+      <div className={`relative z-10 w-full max-w-4xl flex flex-col ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'} gap-12 items-center`}>
+
+        {/* Left/Right: Chapter info */}
+        <motion.div
+          initial={{ opacity: 0, x: isEven ? -50 : 50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.7 }}
+          className="flex-1 text-center md:text-left"
+        >
+          <div
+            className="text-xs tracking-widest uppercase mb-3 font-medium"
+            style={{ color: chapter.color }}
+          >
+            Chapter {chapter.id} · {chapter.date}
+          </div>
+
+          <h2 className="text-3xl md:text-5xl font-light text-white mb-6 leading-tight">
+            {chapter.title}
+          </h2>
+
+          <div
+            className="w-12 h-px mb-6"
+            style={{ background: chapter.accent }}
+          />
+
+          <p className="text-white/50 text-sm italic leading-relaxed">
+            "{chapter.memory}"
+          </p>
+        </motion.div>
+
+        {/* Right/Left: Chat bubbles */}
+        <motion.div
+          initial={{ opacity: 0, x: isEven ? 50 : -50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.7, delay: 0.1 }}
+          className="flex-1 w-full"
+        >
+          <div
+            className="rounded-3xl p-6 backdrop-blur-sm"
+            style={{
+              background: `linear-gradient(135deg, ${chapter.color}15, ${chapter.accent}10)`,
+              border: `1px solid ${chapter.color}25`,
+            }}
+          >
+            {/* Chat header */}
+            <div className="flex items-center gap-2 mb-5 pb-4 border-b border-white/10">
+              <div
+                className="w-2 h-2 rounded-full animate-pulse"
+                style={{ background: chapter.color }}
+              />
+              <span className="text-xs text-white/40 tracking-wide">
+                {chapter.date}
+              </span>
+            </div>
+
+            {/* Messages */}
+            <div>
+              {chapter.messages.map((msg, i) => (
+                <ChatBubble key={i} message={msg} index={i} />
+              ))}
+            </div>
+          </div>
+        </motion.div>
+
+      </div>
+    </motion.div>
+  )
+}
+
+function TimelineDivider() {
+  return (
+    <div className="flex justify-center py-4">
+      <div className="flex flex-col items-center gap-1">
+        <div className="w-px h-12 bg-gradient-to-b from-transparent via-white/20 to-transparent" />
+        <div className="w-1.5 h-1.5 rounded-full bg-white/30" />
+        <div className="w-px h-12 bg-gradient-to-b from-transparent via-white/20 to-transparent" />
+      </div>
+    </div>
+  )
+}
+
+export default function Timeline() {
+  return (
+    <section className="relative bg-black overflow-hidden">
+
+      {/* Section header */}
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="text-center pt-24 pb-8 px-6"
+      >
+        <div className="text-pink-400/60 text-xs tracking-widest uppercase mb-4">
+          ✦ Our Story ✦
+        </div>
+        <h2 className="text-4xl md:text-6xl font-light text-white">
+          How we happened
+        </h2>
+      </motion.div>
+
+      {/* Chapters */}
+      {chapters.map((chapter, index) => (
+        <div key={chapter.id}>
+          <ChapterCard chapter={chapter} index={index} />
+          {index < chapters.length - 1 && <TimelineDivider />}
+        </div>
+      ))}
+
+      {/* Bottom fade */}
+      <div className="h-32 bg-gradient-to-b from-transparent to-black" />
+    </section>
+  )
+}
+</file>
+
+<file path="src/components/vault/HiddenStars.jsx">
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { hiddenStars } from '../../data/vault'
+
+export default function HiddenStars({ foundCount, onFind }) {
+  const [found, setFound] = useState([])
+
+  const handleFind = (star) => {
+    if (found.includes(star.id)) return
+    setFound(f => [...f, star.id])
+    onFind(found.length + 1)
+  }
+
+  return (
+    <>
+      {hiddenStars.map((star) => {
+        const isFound = found.includes(star.id)
+        return (
+          <motion.button
+            key={star.id}
+            onClick={() => handleFind(star)}
+            className="fixed z-30 cursor-pointer"
+            style={{ top: star.top, left: star.left }}
+            animate={{
+              opacity: isFound ? [1, 0] : [0.08, 0.25, 0.08],
+              scale:   isFound ? [1, 1.8, 0] : 1,
+            }}
+            transition={isFound
+              ? { duration: 0.5 }
+              : { duration: 3 + star.id, repeat: Infinity, ease: 'easeInOut' }
+            }
+            title="✨"
+          >
+            <span style={{ fontSize: 18, filter: 'blur(0.5px)' }}>✦</span>
+          </motion.button>
+        )
+      })}
+
+      {/* Found toast */}
+      <AnimatePresence>
+        {foundCount > 0 && foundCount < hiddenStars.length && (
+          <motion.div
+            key={foundCount}
+            initial={{ opacity: 0, y: 20, x: '-50%' }}
+            animate={{ opacity: 1, y: 0, x: '-50%' }}
+            exit={{ opacity: 0, y: -10, x: '-50%' }}
+            className="fixed bottom-8 left-1/2 z-50 px-4 py-2 rounded-full text-xs"
+            style={{
+              background: 'rgba(249,168,212,0.15)',
+              border: '1px solid rgba(249,168,212,0.3)',
+              color: '#f9a8d4',
+            }}
+          >
+            ✦ found {foundCount} of {hiddenStars.length} hidden stars
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  )
+}
+</file>
+
+<file path="src/components/vault/PasswordGate.jsx">
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { PASSWORD } from '../../data/vault'
+
+export default function PasswordGate({ onUnlock }) {
+  const [value, setValue] = useState('')
+  const [error, setError] = useState(false)
+  const [shaking, setShaking] = useState(false)
+
+  const tryUnlock = () => {
+    if (value.toLowerCase().trim() === PASSWORD.toLowerCase()) {
+      onUnlock()
+    } else {
+      setError(true)
+      setShaking(true)
+      setTimeout(() => { setShaking(false); setError(false); setValue('') }, 800)
+    }
+  }
+
+  const handleKey = (e) => {
+    if (e.key === 'Enter') tryUnlock()
+  }
+
+  return (
+    <div className="flex flex-col items-center">
+
+      {/* Lock icon */}
+      <motion.div
+        animate={{ scale: [1, 1.05, 1] }}
+        transition={{ duration: 2, repeat: Infinity }}
+        className="text-5xl mb-6"
+      >
+        🔐
+      </motion.div>
+
+      <h3 className="text-2xl text-white font-light mb-2">
+        Secret Vault
+      </h3>
+      <p className="text-white/30 text-sm mb-8 text-center max-w-xs">
+        You know the password. Think about what I'd choose. 💜
+      </p>
+
+      {/* Hint */}
+      <div
+        className="px-3 py-1.5 rounded-full text-xs mb-6"
+        style={{
+          background: 'rgba(249,168,212,0.08)',
+          border: '1px solid rgba(249,168,212,0.2)',
+          color: 'rgba(249,168,212,0.6)',
+        }}
+      >
+        hint: two words, no space, all lowercase
+      </div>
+
+      {/* Input */}
+      <motion.div
+        animate={shaking ? { x: [-8, 8, -8, 8, 0] } : { x: 0 }}
+        transition={{ duration: 0.4 }}
+        className="w-full max-w-xs"
+      >
+        <input
+          type="text"
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          onKeyDown={handleKey}
+          placeholder="enter password…"
+          className="w-full px-5 py-3 rounded-2xl text-sm text-center text-white/80 placeholder-white/20 outline-none transition-all duration-300"
+          style={{
+            background: 'rgba(255,255,255,0.04)',
+            border: `1px solid ${error
+              ? 'rgba(239,68,68,0.5)'
+              : 'rgba(255,255,255,0.1)'}`,
+          }}
+        />
+
+        <AnimatePresence>
+          {error && (
+            <motion.p
+              initial={{ opacity: 0, y: -4 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              className="text-red-400/70 text-xs text-center mt-2"
+            >
+              nope 😅 think harder
+            </motion.p>
+          )}
+        </AnimatePresence>
+      </motion.div>
+
+      {/* Unlock button */}
+      <motion.button
+        whileHover={{ scale: 1.04 }}
+        whileTap={{ scale: 0.96 }}
+        onClick={tryUnlock}
+        className="mt-5 px-8 py-3 rounded-full text-sm transition-all duration-300"
+        style={{
+          background: value ? 'rgba(249,168,212,0.15)' : 'rgba(255,255,255,0.04)',
+          border: `1px solid ${value ? 'rgba(249,168,212,0.4)' : 'rgba(255,255,255,0.08)'}`,
+          color: value ? '#f9a8d4' : 'rgba(255,255,255,0.2)',
+        }}
+      >
+        Unlock 🔓
+      </motion.button>
+    </div>
+  )
+}
+</file>
+
+<file path="src/components/vault/SecretCard.jsx">
+import { motion, AnimatePresence } from 'framer-motion'
+import { useEffect } from 'react'
+
+export default function SecretCard({ secret, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+
+  return (
+    <AnimatePresence>
+      {secret && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className="fixed inset-0 z-50 flex items-center justify-center p-6"
+          style={{ background: 'rgba(0,0,0,0.88)', backdropFilter: 'blur(16px)' }}
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8, y: 40 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.8, y: 40 }}
+            transition={{ type: 'spring', damping: 24, stiffness: 280 }}
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-md w-full rounded-3xl p-8 text-center"
+            style={{
+              background: 'rgba(10,10,16,0.98)',
+              border: `1px solid ${secret.color}35`,
+              boxShadow: `0 0 80px ${secret.color}20`,
+            }}
+          >
+            {/* Close */}
+            <button
+              onClick={onClose}
+              className="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/40 hover:text-white/70 transition-colors text-sm"
+            >
+              ✕
+            </button>
+
+            {/* Emoji */}
+            <motion.div
+              animate={{ rotate: [0, 8, -8, 0] }}
+              transition={{ duration: 3, repeat: Infinity, repeatDelay: 2 }}
+              className="text-5xl mb-6"
+            >
+              {secret.emoji}
+            </motion.div>
+
+            {/* Type badge */}
+            <div
+              className="inline-block px-3 py-1 rounded-full text-xs tracking-widest uppercase mb-4 font-medium"
+              style={{
+                background: `${secret.color}15`,
+                color: secret.color,
+                border: `1px solid ${secret.color}25`,
+              }}
+            >
+              {secret.type === 'future' ? '✨ future plans' : '💌 secret message'}
+            </div>
+
+            {/* Title */}
+            <h3 className="text-xl text-white font-light mb-5 leading-snug">
+              {secret.title}
+            </h3>
+
+            {/* Divider */}
+            <div
+              className="w-8 h-px mx-auto mb-5"
+              style={{ background: secret.color }}
+            />
+
+            {/* Content */}
+            <p
+              className="text-base leading-relaxed italic"
+              style={{ color: 'rgba(255,255,255,0.75)' }}
+            >
+              "{secret.content}"
+            </p>
+
+            <p className="text-white/15 text-xs mt-8">
+              tap anywhere to close
+            </p>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  )
+}
+</file>
+
+<file path="src/components/vault/VaultContent.jsx">
+import { useState } from 'react'
+import { motion } from 'framer-motion'
+import { secrets } from '../../data/vault'
+import SecretCard from './SecretCard'
+
+export default function VaultContent() {
+  const [selected, setSelected] = useState(null)
+
+  return (
+    <div>
+      <motion.div
+        initial={{ opacity: 0, scale: 0.9 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.5 }}
+        className="text-center mb-8"
+      >
+        <div className="text-3xl mb-3">🔓</div>
+        <h3 className="text-xl text-white font-light mb-2">
+          You found it
+        </h3>
+        <p className="text-white/40 text-sm">
+          {secrets.length} secrets, just for you
+        </p>
+      </motion.div>
+
+      <div className="grid grid-cols-1 gap-3">
+        {secrets.map((secret, i) => (
+          <motion.div
+            key={secret.id}
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.4, delay: i * 0.1 }}
+            onClick={() => setSelected(secret)}
+            className="flex items-center gap-4 p-4 rounded-2xl cursor-pointer transition-all duration-300 group"
+            style={{
+              background: 'rgba(255,255,255,0.03)',
+              border: '1px solid rgba(255,255,255,0.07)',
+            }}
+          >
+            {/* Emoji */}
+            <div
+              className="w-11 h-11 rounded-xl flex items-center justify-center text-xl flex-shrink-0"
+              style={{ background: `${secret.color}18` }}
+            >
+              {secret.emoji}
+            </div>
+
+            {/* Info */}
+            <div className="flex-1 min-w-0">
+              <div
+                className="text-sm font-light text-white/80 group-hover:text-white transition-colors truncate"
+              >
+                {secret.title}
+              </div>
+              <div className="text-xs mt-0.5" style={{ color: secret.color + '80' }}>
+                {secret.type === 'future' ? 'future plans' : 'secret message'}
+              </div>
+            </div>
+
+            {/* Arrow */}
+            <motion.div
+              className="text-white/20 group-hover:text-white/50 transition-colors text-sm flex-shrink-0"
+              animate={{ x: [0, 3, 0] }}
+              transition={{ duration: 1.5, repeat: Infinity, delay: i * 0.2 }}
+            >
+              →
+            </motion.div>
+          </motion.div>
+        ))}
+      </div>
+
+      <SecretCard secret={selected} onClose={() => setSelected(null)} />
+    </div>
+  )
+}
+</file>
+
+<file path="src/data/chapters.js">
+export const chapters = [
+  {
+    id: 1,
+    title: "3rd December, 2024",
+    date: "Her Birthday 🎂",
+    color: "#f9a8d4",      // pink-300
+    accent: "#ec4899",     // pink-500
+    messages: [
+      { from: "me",  text: "Hey Krishi! Happy Birthday 🎂🥳" },
+      { from: "her", text: "Aww thank you Poojan! 😊" },
+      { from: "me",  text: "So how's the birthday going? What are you up to?" },
+      { from: "her", text: "Nothing much, just a normal day honestly 😄" },
+      { from: "me",  text: "A birthday can never be just a normal day 🎉" },
+      { from: "her", text: "haha okay fair point 😭" },
+    ],
+    memory: "One birthday wish. That's all it took to change everything.",
+  },
+  {
+    id: 2,
+    title: "Getting to Know You",
+    date: "December 2024",
+    color: "#a78bfa",      // violet-400
+    accent: "#7c3aed",     // violet-600
+    messages: [
+      { from: "her", text: "okay truth or dare? 😏" },
+      { from: "me",  text: "dare obviously. I'm brave 😎" },
+      { from: "her", text: "liar. truth then 😂" },
+      { from: "me",  text: "okay okay TRUTH 😭" },
+      { from: "her", text: "what's something you've never told anyone?" },
+      { from: "me",  text: "...you really went there huh 🥲" },
+      { from: "her", text: "I'm waiting 😇" },
+    ],
+    memory: "Truth & dare at 2am. We went from strangers to something else entirely.",
+  },
+  {
+    id: 3,
+    title: "January Meeting",
+    date: "January 2025 ✨",
+    color: "#6ee7b7",      // emerald-300
+    accent: "#10b981",
+    messages: [
+      { from: "me",  text: "I can't believe we're actually meeting 😭" },
+      { from: "her", text: "are you nervous? 😄" },
+      { from: "me",  text: "no... yes... maybe a little 😅" },
+      { from: "her", text: "same tbh 🥺" },
+      { from: "me",  text: "Palanpur bus port. I'll be the awkward one standing there" },
+      { from: "her", text: "I'll find you 💜" },
+    ],
+    memory: "Bus port, Palanpur. The moment I saw her, I thought this is mine. This person is mine.",
+  },
+  {
+    id: 4,
+    title: "Valentine & Half Love",
+    date: "14th February 2025 💝",
+    color: "#fb7185",      // rose-400
+    accent: "#e11d48",
+    messages: [
+      { from: "her", text: "happy valentine's day, half boyfriend 😭" },
+      { from: "me",  text: "happy valentine's day, half girlfriend 🥺" },
+      { from: "her", text: "we're so weird 😂" },
+      { from: "me",  text: "the best kind of weird though" },
+      { from: "her", text: "yeah... the best kind 💜" },
+    ],
+    memory: "Half GF, half BF but our feelings were already fully everything.",
+  },
+  {
+    id: 5,
+    title: "The Rough Patch",
+    date: "February - March 2025",
+    color: "#fbbf24",      // amber-400
+    accent: "#d97706",
+    messages: [
+      { from: "me",  text: "I'm sorry okay 😞" },
+      { from: "her", text: "you really know how to make things complicated" },
+      { from: "me",  text: "I know. I'm working on it. Don't give up on me." },
+      { from: "her", text: "I'm not going anywhere, idiot 🙄" },
+      { from: "me",  text: "promise?" },
+      { from: "her", text: "promise. 💜 now stop overthinking" },
+    ],
+    memory: "She could have walked away. She didn't. She stayed. She held us together.",
+  },
+  {
+    id: 6,
+    title: "She Asked",
+    date: "15th March 2025 💍",
+    color: "#c084fc",      // purple-400
+    accent: "#9333ea",
+    messages: [
+      { from: "her", text: "Pinu… I made you something. Read it fully okay?" },
+      { from: "me",  text: "...wait is this a PPT 😭😭" },
+      { from: "her", text: "just READ it 🙈" },
+      { from: "me",  text: "Kira I 🥺" },
+      { from: "her", text: "will you be my boyfriend? just mine, only mine, forever and ever 💜" },
+      { from: "me",  text: "yes. obviously yes. always yes." },
+    ],
+    memory: "She made a whole PPT. A whole presentation. For me. That's when I knew I was the luckiest person alive.",
+  },
+  {
+    id: 7,
+    title: "Our First Date",
+    date: "28th March 2025 🌸",
+    color: "#f9a8d4",
+    accent: "#ec4899",
+    messages: [
+      { from: "me",  text: "Hanuman Dada first, then we figure it out?" },
+      { from: "her", text: "yes! and then we wander 🥰" },
+      { from: "me",  text: "I like wandering with you" },
+      { from: "her", text: "even if we get completely lost?" },
+      { from: "me",  text: "especially if we get completely lost 🫶" },
+    ],
+    memory: "Hanuman Dada's mandir, then roaming all over Palanpur. Our first real date. Saturday, 28th March. I want a hundred more.",
+  },
+]
+</file>
+
+<file path="src/data/games.js">
+// "Do You Know Your Pinu?" Quiz — questions only Kira would get right 💜
+export const quizQuestions = [
+  {
+    id: 1,
+    question: "What sport does Pinu secretly love to play? (besides football)",
+    options: ["Cricket", "Chess ♟️", "Badminton", "Carrom"],
+    correct: 1,
+    reaction: "Chess! Strategy, patience, planning ahead sounds familiar? 😏",
+  },
+  {
+    id: 2,
+    question: "What does Pinu do that almost nobody else gets to see?",
+    options: ["Sings in the shower", "Talks in sleep", "Cries sometimes 🥲", "Dances alone"],
+    correct: 2,
+    reaction: "Only you, Kira. Only ever you. 🥺",
+  },
+  {
+    id: 3,
+    question: "What's Pinu's biggest habit that he tries to hide?",
+    options: ["Procrastinating", "Overthinking everything 🌀", "Sleeping too much", "Forgetting to eat"],
+    correct: 1,
+    reaction: "Overthinking at 3am about things that haven't even happened yet 😭",
+  },
+  {
+    id: 4,
+    question: "What did Pinu call Krishi before she officially proposed?",
+    options: ["Best friend", "Babyy 🥺", "Half girlfriend 💝", "Kira"],
+    correct: 2,
+    reaction: "Half girlfriend the most accurate and also most complicated label 😂💜",
+  },
+  {
+    id: 5,
+    question: "Where did they meet in person for the very first time?",
+    options: ["Gandhinagar", "Vapi", "Palanpur bus port 🚌", "Silvasa"],
+    correct: 2,
+    reaction: "Palanpur bus port. Nervous, awkward, and absolutely worth it. 🫶",
+  },
+  {
+    id: 6,
+    question: "What was the first game they ever played together online?",
+    options: ["Chess", "PUBG", "Truth & Dare 😏", "Ludo"],
+    correct: 2,
+    reaction: "Truth & Dare. That's where the walls came down. You know it too. 😌",
+  },
+  {
+    id: 7,
+    question: "What was their first proper offline date?",
+    options: [
+      "A café in Gandhinagar",
+      "Hanuman Dada's mandir, then roaming Palanpur 🌸",
+      "Movie in Vapi",
+      "Walking on a beach"
+    ],
+    correct: 1,
+    reaction: "28th March 2025. Hanuman Dada's blessings + getting completely lost. Perfect. 💜",
+  },
+]
+
+// Memory card pairs — update with real photos later
+export const cardPairs = [
+  { id: 1, emoji: '♟️',  label: 'Chess moves' },
+  { id: 2, emoji: '🌙',  label: 'Late night calls' },
+  { id: 3, emoji: '🎭',  label: 'Truth & Dare' },
+  { id: 4, emoji: '🚌',  label: 'Palanpur meeting' },
+  { id: 5, emoji: '🌸',  label: 'First date' },
+  { id: 6, emoji: '💜',  label: 'Just us' },
+]
+
+// Secret message shown after winning
+export const secretMessage = "Tu guess kar gayi matlab tu mujhe sachme jaanti hai. Aur woh feeling that someone actually knows me vo sirf tune di hai, Kira. 🥺💜"
+</file>
+
+<file path="src/data/loveStats.js">
+export const config = {
+  // 💜 The day everything changed — her birthday, his message, their beginning
+  heartConnectedDate: new Date('2024-12-03T00:00:00'),
+
+  // 💍 Official — the day she asked, the day he said yes
+  startDate: new Date('2025-03-15T00:00:00'),
+
+  // Labels for each date (shown in the stats UI)
+  dateLabels: {
+    heart: {
+      label: "Dil wala connection",   // heart-wala connection 🫶
+      emoji: "💜",
+      description: "The day a birthday wish started everything"
+    },
+    official: {
+      label: "Officially ours",
+      emoji: "💍",
+      description: "The day she asked, the day he said yes"
+    }
+  },
+
+  // Next meetup — July 31st 2025 ✈️
+  nextMeetup: {
+    date: new Date('2025-07-31T00:00:00'),
+    label: "Next time I see my Kira",
+    emoji: "🛤️",
+  },
+
+  // Milestones counted from official start date (15 March 2025)
+  milestones: [
+    { days: 50,   label: "50 days of officially us",     emoji: "🌱" },
+    { days: 100,  label: "100 days together",            emoji: "🎉" },
+    { days: 200,  label: "200 days strong",              emoji: "💪" },
+    { days: 365,  label: "One whole year 🥺",            emoji: "🎂" },
+    { days: 500,  label: "500 days of chaos & love",     emoji: "🌪️" },
+    { days: 730,  label: "Two years, still us",          emoji: "💜" },
+    { days: 1000, label: "1000 days. Legendary.",        emoji: "👑" },
+  ],
+
+  // Approximate hours per day talked
+  avgHoursPerDay: 4,
+}
+</file>
+
+<file path="src/data/memories.js">
+// 💜 All 60 memories with voice notes
+// 📌 Poojan: Record your voice notes and place them in public/voice/
+// Naming convention: 1.mp4, 2.mp4 ... 60.mp4
+// Both .mp4 and .m4a formats work in browser
+
+export const memories = [
+  { id: 1,  image: '/memories/1.jpeg',  voiceNote: '/voice/1.mp4',  caption: "Jab tu aise ready hoke saamne aayegi.... us din to dil to gaya kaam se 💗", color: '#fca5a5' },
+  { id: 2,  image: '/memories/2.jpeg',  voiceNote: '/voice/2.mp4',  caption: "Tera ye cute sa pagalpan hi toh meri favourite cheez hai… tu hasi toh sab perfect lagta hai 😄❤️", color: '#fca5a5' },
+  { id: 3,  image: '/memories/3.jpeg',  voiceNote: '/voice/3.mp4',  caption: "Itni simplicity me bhi itni grace… tu alag hi level ki hai yaar 💫💗", color: '#a5b4fc' },
+  { id: 4,  image: '/memories/4.jpeg',  voiceNote: '/voice/4.mp4',  caption: "Nature ke beech tu aur bhi zyada khubsurat lagti hai… jaise sab kuch tujhe match kar raha ho 🌿❤️", color: '#6ee7b7' },
+  { id: 5,  image: '/memories/5.jpeg',  voiceNote: '/voice/5.mp4',  caption: "Chahe tu thodi door ho ya shadow me… meri nazar bas tujhe hi dhundti hai 🫀💗", color: '#f9a8d4' },
+  { id: 6,  image: '/memories/6.jpeg',  voiceNote: '/voice/6.mp4',  caption: "Teri smile me itni warmth hai… jaise ghar mil gaya ho 🏡❤️", color: '#fdba74' },
+  { id: 7,  image: '/memories/7.jpeg',  voiceNote: '/voice/7.mp4',  caption: "Tujhe khush dekhna hi mera favourite moment hai… bas aise hi hasta rehna 💗", color: '#93c5fd' },
+  { id: 8,  image: '/memories/8.jpeg',  voiceNote: '/voice/8.mp4',  caption: "Tera ye thoda sa attitude aur cuteness… deadly combination hai 😌❤️", color: '#c4b5fd' },
+  { id: 9,  image: '/memories/9.jpeg',  voiceNote: '/voice/9.mp4',  caption: "Simple moments bhi special ho jaate hain… jab tu saath hoti hai 🫂💗", color: '#fcd34d' },
+  { id: 10, image: '/memories/10.jpeg', voiceNote: '/voice/10.mp4', caption: "Barish ho ya life… bas tu saath ho toh sab beautiful lagta hai ☔❤️", color: '#86efac' },
+  { id: 12, image: '/memories/12.jpeg', voiceNote: '/voice/11.mp4', caption: "Tujhe aise side me muskuraate hue dekhna… mera weakness hai 💗", color: '#fca5a5' },
+  { id: 13, image: '/memories/13.jpeg', voiceNote: '/voice/12.mp4', caption: "Kabhi kabhi tu itni calm lagti hai… jaise meri saari tension tu hi le jaati ho 🌊❤️", color: '#a5b4fc' },
+  { id: 14, image: '/memories/14.jpeg', voiceNote: '/voice/13.mp4', caption: "Tera ye cute filter wala face bhi… dil chura leta hai bina permission ke 😝💗", color: '#6ee7b7' },
+  { id: 19, image: '/memories/19.jpeg', voiceNote: '/voice/14.mp4', caption: "Tujhe jitna dekhun utna kam lagta hai… tu meri favourite view hai ❤️", color: '#fcd34d' },
+  { id: 20, image: '/memories/20.jpeg', voiceNote: '/voice/15.mp4', caption: "Teri aankhon me kuch toh hai… jo har baar mujhe aur paas le aata hai 🫀💗", color: '#86efac' },
+  { id: 21, image: '/memories/21.jpeg', voiceNote: '/voice/16.mp4', caption: "Hum dono ek frame me… bas isi feeling ke liye sab kuch worth hai 🫂❤️", color: '#fda4af' },
+  { id: 22, image: '/memories/22.jpeg', voiceNote: '/voice/17.mp4', caption: "Tere saath har photo ek memory nahi… ek feeling ban jaati hai 💗", color: '#67e8f9' },
+  { id: 23, image: '/memories/23.jpeg', voiceNote: '/voice/18.mp4', caption: "Tu khud itni cute hai… phir bhi coffee se hide kar rahi hai 😌❤️", color: '#ddd6fe' },
+  { id: 24, image: '/memories/24.jpeg', voiceNote: '/voice/19.mp4', caption: "Teri simple si smile hi itni peaceful lagti hai… jaise sab kuch theek ho jayega ❤️", color: '#fecaca' },
+  { id: 25, image: '/memories/25.jpeg', voiceNote: '/voice/20.mp4', caption: "Tere special days bhi tere bina incomplete lagte… tu hi har moment ko special banati hai 💗", color: '#bbf7d0' },
+  { id: 26, image: '/memories/26.jpeg', voiceNote: '/voice/21.mp4', caption: "Tujhe haste hue dekh ke bas ek hi wish hoti hai… ye moment kabhi khatam na ho 😄❤️", color: '#fde68a' },
+  { id: 28, image: '/memories/28.jpeg', voiceNote: '/voice/22.mp4', caption: "Har baar tujhe dekh ke lagta hai… main firse tujhe pasand kar raha hoon 💗", color: '#fbcfe8' },
+  { id: 29, image: '/memories/29.jpeg', voiceNote: '/voice/23.mp4', caption: "Teri har chhoti si smile bhi itna bada effect karti hai… tu samajhti hi nahi 🫀", color: '#d9f99d' },
+  { id: 30, image: '/memories/30.jpeg', voiceNote: '/voice/24.mp4', caption: "Sach me… tu jitni baar dikhti hai, utni baar dil fir se aa jata hai ❤️", color: '#e9d5ff' },
+  { id: 31, image: '/memories/31.jpeg', voiceNote: '/voice/25.mp4', caption: "Tera ye carefree laugh… meri life ka best sound hai 😄💗", color: '#fca5a5' },
+  { id: 32, image: '/memories/32.jpeg', voiceNote: '/voice/26.mp4', caption: "Tere saath sab kuch natural lagta hai… jaise mujhe act hi nahi karna padta ❤️", color: '#5eead4' },
+  { id: 33, image: '/memories/33.jpeg', voiceNote: '/voice/27.mp4', caption: "Tu jab aise seedha dekh ke muskuraati hai… dil literally melt ho jata hai 🫠💗", color: '#c7d2fe' },
+  { id: 34, image: '/memories/34.jpeg', voiceNote: '/voice/28.mp4', caption: "Har angle se tu itni beautiful kaise lagti hai… ye mystery hai ❤️", color: '#fed7aa' },
+  { id: 35, image: '/memories/35.jpeg', voiceNote: '/voice/29.mp4', caption: "Main bas itna jaanta hoon… tujhe dekh ke hi din better ho jata hai 💗", color: '#bbf7d0' },
+  { id: 36, image: '/memories/36.jpeg', voiceNote: '/voice/30.mp4', caption: "Tera ye cute side hi meri weakness hai… aur main happily weak hoon tere liye 😌❤️", color: '#fde047' },
+  { id: 37, image: '/memories/37.jpeg', voiceNote: '/voice/31.mp4', caption: "Tujhe aise calm dekh ke lagta hai… tu hi meri peace hai 💗", color: '#93c5fd' },
+  { id: 38, image: '/memories/38.jpeg', voiceNote: '/voice/32.mp4', caption: "Mirror me bhi tu itni pyaari lagti hai… real me toh kya hi bolu ❤️", color: '#f0abfc' },
+  { id: 39, image: '/memories/39.jpeg', voiceNote: '/voice/33.mp4', caption: "Sunlight ho ya life… tu dono me hi glow karti hai ☀️💗", color: '#bef264' },
+  { id: 40, image: '/memories/40.jpeg', voiceNote: '/voice/34.mp4', caption: "Tujhe aise door se dekhna bhi special lagta hai… tu alag hi hai ❤️", color: '#ddd6fe' },
+  { id: 41, image: '/memories/41.jpeg', voiceNote: '/voice/35.mp4', caption: "Tera ye cute aur funny version hi meri life ka best part hai 😝💗", color: '#fda4af' },
+  { id: 42, image: '/memories/42.jpeg', voiceNote: '/voice/36.mp4', caption: "Har baar tujhe dekh ke smile aa hi jaati hai… control nahi hota ❤️", color: '#67e8f9' },
+  { id: 43, image: '/memories/43.jpeg', voiceNote: '/voice/37.mp4', caption: "Mask ke peeche bhi tu itni cute lag sakti hai… unfair hai ye 😷💗", color: '#c4b5fd' },
+  { id: 44, image: '/memories/44.jpeg', voiceNote: '/voice/38.mp4', caption: "Teri aankhon me itni depth hai… har baar kho jaata hoon ❤️", color: '#fecdd3' },
+  { id: 45, image: '/memories/45.jpeg', voiceNote: '/voice/39.mp4', caption: "Tera ye natural look hi sabse zyada beautiful lagta hai 💗", color: '#bbf7d0' },
+  { id: 46, image: '/memories/46.jpeg', voiceNote: '/voice/40.mp4', caption: "Tera thoda sa nakhra bhi itna pyaara lagta hai… dil le leta hai ❤️", color: '#fde68a' },
+  { id: 47, image: '/memories/47.jpeg', voiceNote: '/voice/41.mp4', caption: "Traditional me tu next level lagti hai… nazar hi nahi hatt ti 😍💗", color: '#93c5fd' },
+  { id: 48, image: '/memories/48.jpeg', voiceNote: '/voice/42.mp4', caption: "Tujhe sunlight me dekh ke lagta hai… tu hi meri brightness hai ☀️❤️", color: '#fbcfe8' },
+  { id: 49, image: '/memories/49.jpeg', voiceNote: '/voice/43.mp4', caption: "Teri ye smile na… bina reason ke bhi mood achha kar deti hai 😊💗", color: '#d9f99d' },
+  { id: 50, image: '/memories/50.jpeg', voiceNote: '/voice/44.mp4', caption: "Itni cute kaise ho sakti hai koi… seriously samajh ke bahar hai 🥺❤️", color: '#e9d5ff' },
+  { id: 51, image: '/memories/51.jpeg', voiceNote: '/voice/45.mp4', caption: "Tera ye funny side hi meri life ka best part hai… kabhi bore nahi hone deta 😝💗", color: '#fca5a5' },
+  { id: 52, image: '/memories/52.jpeg', voiceNote: '/voice/46.mp4', caption: "Jab tu side me muskuraati hai na… bas wahi moment repeat karna hai ❤️", color: '#5eead4' },
+  { id: 53, image: '/memories/53.jpeg', voiceNote: '/voice/47.mp4', caption: "Teri hasi itni real hoti hai… dil ko directly touch karti hai 💗", color: '#c7d2fe' },
+  { id: 54, image: '/memories/54.jpeg', voiceNote: '/voice/48.mp4', caption: "Tujhe aise lost dekh ke lagta hai… kaash us waqt bhi tu mujhe hi yaad kar rahi ho 🫀❤️", color: '#fed7aa' },
+  { id: 55, image: '/memories/55.jpeg', voiceNote: '/voice/49.mp4', caption: "Simple si tu… par mere liye sabse special tu hi hai 💗", color: '#bbf7d0' },
+  { id: 56, image: '/memories/56.jpeg', voiceNote: '/voice/50.mp4', caption: "Black & white me bhi tu itni pyaari lagti hai… imagine real me kitni hogi ❤️", color: '#fde047' },
+  { id: 57, image: '/memories/57.jpeg', voiceNote: '/voice/51.mp4', caption: "Tujhe focused dekh ke bhi ek alag hi pyaar feel hota hai… tu har mood me perfect hai 💗", color: '#93c5fd' },
+  { id: 58, image: '/memories/58.jpeg', voiceNote: '/voice/52.mp4', caption: "Teri ye innocent si smile hi meri weakness hai 😊❤️", color: '#f0abfc' },
+  { id: 59, image: '/memories/59.jpeg', voiceNote: '/voice/53.mp4', caption: "Tera ye thoda sa attitude + cuteness… deadly combo hai 😌💗", color: '#bef264' },
+  { id: 60, image: '/memories/60.jpeg', voiceNote: '/voice/54.mp4', caption: "Tujhe aise door se dekhna bhi special lagta hai… tu hi meri peace hai 💫❤️", color: '#ddd6fe' },
+]
+</file>
+
+<file path="src/data/music.js">
+// 🎵 Our playlist — Bollywood love songs, 2014–2022 era
+// 📌 Poojan: Download the songs and place mp3s in public/music/
+// Cover art goes in public/music/ too (jpg/png)
+
+export const playlist = [
+  {
+    id: 1,
+    title: "Tum Hi Ho",
+    artist: "Arijit Singh",
+    film: "Aashiqui 2 (2013)",
+    src: "/music/tum-hi-ho.mp3",
+    cover: "/music/cover-tum-hi-ho.jpeg",
+    color: "#f9a8d4",
+    note: "Tu itni miss hoti hain har baar yehi yaad ata hein🥺",
+  },
+  {
+    id: 2,
+    title: "Phir Bhi Tumko Chaahunga",
+    artist: "Arijit Singh",
+    film: "Half Girlfriend (2017)",
+    src: "/music/phir-bhi-tumko.mp3",
+    cover: "/music/cover-phir-bhi.jpeg",
+    color: "#a78bfa",
+    note: "always, hamesha tujhe itna hi pyaar karunga and isse zyada bhi💜",
+  },
+  {
+    id: 3,
+    title: "Agar Tum Saath Ho",
+    artist: "Arijit Singh & Alka Yagnik",
+    film: "Tamasha (2015)",
+    src: "/music/agar-tum-saath-ho.mp3",
+    cover: "/music/cover-agar-tum.jpeg",
+    color: "#6ee7b7",
+    note: "tu saath hein, aur kuch nahi chahiye mujhe kira ",
+  },
+  {
+    id: 4,
+    title: "Raabta",
+    artist: "Arijit Singh",
+    film: "Agent Vinod (2012)",
+    src: "/music/raabta.mp3",
+    cover: "/music/cover-raabta.jpeg",
+    color: "#fbbf24",
+    note: "its just YOU + ME = US",
+  },
+  {
+    id: 5,
+    title: "Hawayein",
+    artist: "Arijit Singh",
+    film: "Jab Harry Met Sejal (2017)",
+    src: "/music/hawayein.mp3",
+    cover: "/music/cover-hawayein.jpeg",
+    color: "#fb7185",
+    note: "Long distance but ye sunke lagta ki tu pass main hi hein",
+  },
+  {
+    id: 6,
+    title: "Tu Hi Yaar Mera",
+    artist: "Arijit Singh & Neha Kakkar",
+    film: "Pati Patni Aur Woh (2019)",
+    src: "/music/tu-hi-yaar.mp3",
+    cover: "/music/cover-tu-hi-yaar.jpeg",
+    color: "#38bdf8",
+    note: "Tu hi yaar mera that's it. That's the whole feeling.",
+  },
+  {
+    id: 7,
+    title: "Dil Diyan Gallan",
+    artist: "Atif Aslam",
+    film: "Tiger Zinda Hai (2017)",
+    src: "/music/dil-diyan-gallan.mp3",
+    cover: "/music/cover-dil-diyan.jpeg",
+    color: "#c084fc",
+    note: "dil ko baat karne dee kira. That's what we do. Everyday Always right? 💜",
+  },
+  {
+    id: 8,
+    title: "Khairiyat",
+    artist: "Arijit Singh",
+    film: "Chhichhore (2019)",
+    src: "/music/khairiyat.mp3",
+    cover: "/music/cover-khairiyat.jpeg",
+    color: "#f9a8d4",
+    note: "ye tab sunta hun jab aapni baat nai hoti teri bohot fikr hoti hein, tujhe bohot miss karta hunnn 🥺",
+  },
+]
+</file>
+
+<file path="src/data/places.js">
+// 📌 Real coordinates used where known. Update captions / images as needed.
+export const places = [
+  {
+    id: 1,
+    name: "Vidyamandir Trust, Palanpur",
+    lat: 24.1725,
+    lng: 72.4354,
+    type: "school",
+    date: "7th Std - 12th Std",
+    caption: "Same school. Same corridors. Different worlds back then. If only we'd known. 😭",
+    image: "/memories/memory1.jpg",   // 📌 update with school photo if you have one
+    color: "#a78bfa",
+    emoji: "🏫",
+  },
+  {
+    id: 2,
+    name: "Palanpur Bus Port",
+    lat: 24.1800,
+    lng: 72.4300,
+    type: "first",
+    date: "January 2025",
+    caption: "I was nervous the whole bus ride there. The moment I saw her, everything went quiet. She was exactly who I thought she'd be - and somehow even more. 🥺",
+    image: "/memories/memory2.jpg",
+    color: "#f9a8d4",
+    emoji: "💫",
+  },
+  {
+    id: 3,
+    name: "Hanuman Dada's Mandir, Palanpur",
+    lat: 24.1750,
+    lng: 72.4380,
+    type: "date",
+    date: "28th March 2025",
+    caption: "First stop on our first official date. We asked for blessings. I think we got them. 🙏",
+    image: "/memories/memory3.jpg",
+    color: "#fbbf24",
+    emoji: "🛕",
+  },
+  {
+    id: 4,
+    name: "Palanpur City (Our Wandering)",
+    lat: 24.1720,
+    lng: 72.4330,
+    type: "date",
+    date: "28th March 2025",
+    caption: "No plan. No destination. Just us walking around, talking about everything and nothing. The best kind of date. 🌸",
+    image: "/memories/memory4.jpg",
+    color: "#6ee7b7",
+    emoji: "🌸",
+  },
+  {
+    id: 5,
+    name: "Gandhinagar - His World",
+    lat: 23.2156,
+    lng: 72.6369,
+    type: "special",
+    date: "Always",
+    caption: "Where he sits with his laptop, thinks too much, plays chess alone, and misses her from 353 km away. 💜",
+    image: "/memories/memory5.jpg",
+    color: "#c084fc",
+    emoji: "💻",
+  },
+  {
+    id: 6,
+    name: "Vapi / Silvasa - Her World",
+    lat: 20.3893,
+    lng: 72.9106,
+    type: "special",
+    date: "Always",
+    caption: "Where she's studying CMA, putting in all the effort, and somehow still always has time for him. 353 km away. Never feels that far. 🫶",
+    image: "/memories/memory6.jpg",
+    color: "#fb7185",
+    emoji: "📚",
+  },
+]
+</file>
+
+<file path="src/data/vault.js">
+// 🔐 Only Kira would know this — it's their names + their anniversary date
+export const PASSWORD = "kirapinu0329"
+
+export const secrets = [
+  {
+    id: 1,
+    type: "message",
+    title: "The moment I knew",
+    emoji: "💜",
+    color: "#f9a8d4",
+    content: "It was somewhere in those late night calls, playing truth and dare, laughing about nothing — when I thought to myself: kuch bhi ho, mujhe ye chahiye. That was the moment. That was you.",
+  },
+  {
+    id: 2,
+    type: "message",
+    title: "What only you get to see",
+    emoji: "🌙",
+    color: "#a78bfa",
+    content: "I overthink. I cry sometimes. I carry things quietly that I never show anyone. But with you — it all just comes out. You're the only person I don't have to be okay in front of. That's not small. That's everything.",
+  },
+  {
+    id: 3,
+    type: "message",
+    title: "What I love most about you",
+    emoji: "🫶",
+    color: "#6ee7b7",
+    content: "You always show up. Even on the days I'm difficult, even when I have a bad nature, you choose to love me more. I don't deserve that. But I'm going to spend a long time trying to.",
+  },
+  {
+    id: 4,
+    type: "future",
+    title: "Things I want with you",
+    emoji: "✨",
+    color: "#fbbf24",
+    content: "One more date in Palanpur. Then a hundred more cities. I want to visit a mandir with you on every trip. I want late nights and road trips and dumb fights we forget in an hour. I want all the boring, beautiful, ordinary days — with you in them.",
+  },
+  {
+    id: 5,
+    type: "message",
+    title: "A letter — handwritten, just for you",
+    emoji: "📖",
+    color: "#c084fc",
+    // This card opens the handwritten booklet photo — path to be updated by Poojan
+    content: "Some things I couldn't type. So I wrote them. For you. With my own hands. Open the booklet, Kira. 💜",
+    isBooklet: true,                   // custom flag — use this to render photo instead
+    bookletImage: "/vault/letter.jpg", // 📌 Poojan: add your handwritten photo here
+  },
+  {
+    id: 6,
+    type: "future",
+    title: "A promise",
+    emoji: "🤝",
+    color: "#fb7185",
+    content: "I'll never disappear. Even when things get hard, even when I'm lost in my own head — I'll come back. Always. Because losing you is the one thing I genuinely cannot handle. So I won't. Simple as that.",
+  },
+]
+
+// Hidden star positions scattered across the whole page
+export const hiddenStars = [
+  { id: 1, top: '10%',  left: '6%'  },
+  { id: 2, top: '25%',  left: '92%' },
+  { id: 3, top: '43%',  left: '3%'  },
+  { id: 4, top: '62%',  left: '89%' },
+  { id: 5, top: '80%',  left: '8%'  },
+]
+</file>
+
+<file path="src/hooks/useCountdown.js">
+import { useState, useEffect } from 'react'
+
+export default function useCountdown(targetDate) {
+  const calculate = () => {
+    const now = new Date()
+    const diff = targetDate - now
+
+    if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0, passed: true }
+
+    return {
+      days:    Math.floor(diff / (1000 * 60 * 60 * 24)),
+      hours:   Math.floor((diff / (1000 * 60 * 60)) % 24),
+      minutes: Math.floor((diff / (1000 * 60)) % 60),
+      seconds: Math.floor((diff / 1000) % 60),
+      passed:  false,
+    }
+  }
+
+  const [time, setTime] = useState(calculate)
+
+  useEffect(() => {
+    const interval = setInterval(() => setTime(calculate()), 1000)
+    return () => clearInterval(interval)
+  }, [targetDate])
+
+  return time
+}
+</file>
+
+<file path="src/hooks/useLoveStats.js">
+import { useState, useEffect } from 'react'
+import { config } from '../data/loveStats'
+
+export default function useLoveStats() {
+  const calculate = () => {
+    const now = new Date()
+    const diff = now - config.startDate
+
+    const totalSeconds = Math.floor(diff / 1000)
+    const totalMinutes = Math.floor(diff / (1000 * 60))
+    const totalHours   = Math.floor(diff / (1000 * 60 * 60))
+    const totalDays    = Math.floor(diff / (1000 * 60 * 60 * 24))
+    const totalWeeks   = Math.floor(totalDays / 7)
+    const totalMonths  = Math.floor(totalDays / 30.44)
+
+    const hoursTalked  = Math.floor(totalDays * config.avgHoursPerDay)
+
+    // Find next milestone
+    const nextMilestone = config.milestones.find(m => m.days > totalDays) || null
+    const lastMilestone = [...config.milestones].reverse().find(m => m.days <= totalDays) || null
+
+    return {
+      totalDays,
+      totalWeeks,
+      totalMonths,
+      totalHours,
+      totalMinutes,
+      totalSeconds,
+      hoursTalked,
+      nextMilestone,
+      lastMilestone,
+    }
+  }
+
+  const [stats, setStats] = useState(calculate)
+
+  useEffect(() => {
+    const interval = setInterval(() => setStats(calculate()), 1000)
+    return () => clearInterval(interval)
+  }, [])
+
+  return stats
+}
+</file>
+
+<file path="src/hooks/useScrollProgress.js">
+import { useState, useEffect } from 'react'
+
+export default function useScrollProgress(ref) {
+  const [progress, setProgress] = useState(0)
+
+  useEffect(() => {
+    const el = ref?.current
+    if (!el) return
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          const onScroll = () => {
+            const rect = el.getBoundingClientRect()
+            const total = el.offsetHeight - window.innerHeight
+            const scrolled = -rect.top
+            setProgress(Math.min(Math.max(scrolled / total, 0), 1))
+          }
+          window.addEventListener('scroll', onScroll)
+          return () => window.removeEventListener('scroll', onScroll)
+        }
+      },
+      { threshold: 0 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [ref])
+
+  return progress
+}
+</file>
+
+<file path="src/hooks/useStarfield.js">
+
+</file>
+
+<file path="src/hooks/useTypingEffect.js">
+import { useState, useEffect } from 'react'
+
+export default function useTypingEffect(text, speed = 60, startDelay = 800) {
+  const [displayed, setDisplayed] = useState('')
+  const [done, setDone] = useState(false)
+
+  useEffect(() => {
+    let i = 0
+    setDisplayed('')
+    setDone(false)
+    const delay = setTimeout(() => {
+      const interval = setInterval(() => {
+        setDisplayed(text.slice(0, i + 1))
+        i++
+        if (i >= text.length) {
+          clearInterval(interval)
+          setDone(true)
+        }
+      }, speed)
+      return () => clearInterval(interval)
+    }, startDelay)
+    return () => clearTimeout(delay)
+  }, [text])
+
+  return { displayed, done }
+}
+</file>
+
+<file path="src/index.css">
+@import "tailwindcss";
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+</file>
+
+<file path="src/main.jsx">
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import L from 'leaflet'
+import 'leaflet/dist/leaflet.css'
+import markerIcon from 'leaflet/dist/images/marker-icon.png'
+import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png'
+import markerShadow from 'leaflet/dist/images/marker-shadow.png'
+import './index.css'
+import App from './App.jsx'
+
+delete L.Icon.Default.prototype._getIconUrl
+L.Icon.Default.mergeOptions({
+  iconUrl: markerIcon,
+  iconRetinaUrl: markerIcon2x,
+  shadowUrl: markerShadow,
+})
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+</file>
+
+<file path="vite.config.js">
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+})
+</file>
+
+</files>
